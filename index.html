@@ -1,0 +1,1037 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>B737-800 Perfo</title>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="B737-800">
+<meta name="theme-color" content="#0a0f1e">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="B737-800">
+<meta name="theme-color" content="#0d1117">
+<link rel="apple-touch-icon" sizes="180x180" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAYAAAA9zQYyAAAVVklEQVR4nO2deXAk5XmHf93TPZc0I81odO1qJS1iDzC7a1iCHBvwggtTIZuY29iuynopUynnAFwUleLIlovC3sQFceHY5DThMDiBghDHNuCNQ2yORLDLslx7sexKq5W00kgjzX11d/6QetRz9HTP3dPzPlVTmj6+/lozz7zzfkf3MGggLs+glLsuGPCtacS5EOXj9vinlMuhwATTqHPh6lVRIXlV0LsfYVAKvdf1krymlWhJHBwYzV/5/on+Wp0PUSO2jEwrF92TY0V3r6XcNYnQaiIXFDgfitBNTu77nCu47EctxK6q0AVzYn0SEyZG6YBS7lqIXZUD5YqsV+JCX03BgK+3GudE1A+3x39WuVzu+18NsSs+QCkya+VWAAndjOQKnUspTlQqdUWFlTKrnbQeiZUEA76eSs6JqD9uj39W7756PKlE6rIK6onKpYqcORYJ3XSUIrSMHmfKEbvkAlpRuVyRM8cM+LorOgBRd9we/1y5ZbUcKlVqtpSday0z0XoU7BhQuFXCgByAEiJ0MZmrKXIw4PNV7WBEXXB7/P5qHKdYkNQbqXVFaD2NP4KolGLRWm+k1hRaj8xVllyiR9M9qoKWX3qk1p1DU2QmmoGiQsufiDrL3OhoQ48GRehi6I3SqnM5SmldmrF3477P+X4hMssfeIuEdGdCmLtkJv7S5ZOx53K3y4zOxH957cfhv83dzotS0hsXp66ciP50qz/xWz3l0yzDv7rO8ZVD3bYdizZLt02QoucsJt+7ejz6uC8mnKn9K1B/3JNjuoKnyzMoqTUSCwqtljfL4qpNNqkSdfnE6+X+sYWbGUmSfnxBx96XhttudSdE/6fnEv+t3N6WEoPFykd4pvMHF3oefXaT6+6RpdRB5f5q5Z/Z7Lr3sNf6mcsnY8/tmIz+22kXv+npza6//KTTuvX2g4E/7UiIZff9GplcqZXLwYHRjG9qUhdNOYoNU8qPVsCZlkIjS6lDADDp4jaUWr4nKky4E4JfYMAt2VjNgaPTLm7TYa/1M+0pMXD1eORxR1oKbwwkD1x8Nv5KlGPcr69xXFfO/9EsFPNLK4LnRWi1VKOO8hoqQgNAlGPaT3Tw2wBgbTh9HIpzfHDU+6z8/Mbj4Ye3n43/Krf8rNOyLmiz+DoSor8nKkxolT/Tvvyh6Y0I46yEtLx9TUT4GABWthvudaoVaqlIoSitmkPXOK1oGh4c9T7LShA6E8LsF8ejj184m/i1cvtKyrBUrDwAWAUp9tUjwQc5UUqWUF7KWWjYtXqNRi31yCVL6Ab1auRiqMhz/9jCTcWEhUZL/963Fm75pIPf9q+bXPc8s9l937feCdxmE6RosfJrw+mjADDrtAyJDFhWggAA022Wc1a2HytWZysgS50bpTX7oVs5OlcDVoKwbS7x6vnzyTeXbGz362sdN2iVWRdKHz1vIfl/ISvr3TfUtivOMe3HO/nt+3vtVzvTUvDSqdgL9Th3o6HHxUyELnUSSA0xynnIFI3AD456n5Ofb15Iju36KHh/ofJXno7+5KMu62dfX+O47nNTsee1jv/VI6EHXl3n+Nq73bYrX1vruNEmSLGNgeTbV49HH+tIiCVP1zQzyijNKFcCjc+dgwGfu+6VEhXh9vhVuy1rQSFHZaHrdl+OEjBahCaaCBYwVLpBEGUhO5zVKGx0urFCo+cl0KP0R11RupnbI0cpB2EqSroEiyCMDglNmArGKN11MsGAz9mwyomycHv8Ue29qk8hZylCE6aCGoWEqSChCVNBKQdhKhgJF9kafRIEUS040Fc8YSIo5SBMBUVowlSQ0ISpoJSDMBUkNGEqKOUgTAVF6CZizLd60xmiMBShm4Ax3/J9OVag96sIJLSBGfNBLLCa3q8iGHFyUsujIjKhAxLaQJDIlcNIuKjR59DSjPlKTyFG/a1700YtOLfHb6hLsFqFfZbyf71Ofs9anULOUspRZyoRWY3gwnjmuds7VPXjNxMkdJ2ohchEPiR0jam1yBSdsyGhawRF5MZAQleZeopM0TkfmstRJfZZfKaNypnfNlF8gIwKRegKMYLE5UTnor+j896zeauCZdZTb0joMmm0yOVGy4zIBaRVoxlEliGhS6DREsuUeh4Fo/HWm3VJ3UwyAyS0Lowisszo3IHM82LCVfLzfM0msgw1CovQrA294MCotsx7dz2MrTcX3NSsMgMUoQtiZInVorPuaLx318Oq27be3PTzeEhoBUYWWQ1dIudKfM8Td2Wey7m0CWQGSOgsrhL8hpZ6tH8EcpowNn1CX1oho5Q4F5PIDJDQeRhR6tH+kczzsekTWc+V2zLoFRnmmypMQhfACFLniqoUOXd9Zt8WFlmGhFahUVKrRWPV/R9/QD0/LoBZRZYhoYtQT6krEXns63vuKph6KDC7yDIktAa1lrpSkZVlC0ndKiLLkNA6qLbUevPjrDIqIuceRz52q4ksQ0LrpBpSV5ofq4mctc/0CVwl+Ms5PVNAQpdAuVJXK63Qyz6Lr2WlJqFLpBSp6y2yklaVmoQug2JS1yo/JvRBQpdJrtT1yI9LpRWjNAldAVcJ/qz5FEaMxq0mNQldAbLMRhRZSStJTUKXSO4MNy2ZjZIft4rUDRc6ODDaFIMApVzOVI/8uBxaQeqGC+2eHMvIYjSx9Ug82j+SidJGicbFMLvUDRcaWJU6ODBqiJGuUi8ubQaRlZhZakMIDaxKPdo/gn3Ty+vq/aKXfJW0Yv5xM4jcChhGaCVyn+6+6dpLXYnEAIB7nrhLTy+H0TBrlDaU0Mp8GkBNo3VFImtMom8WzCi1oYQGCksNoGpik8irjM4dQHDleTPfi0OJ4YQG8qUGVnsT5OHmUsQu6w5CJhbZzDAuz6BhfzRITUQ5Z1WTWpZe67KkPIrdv0KDZsqjla9bM99juul+NKhQpAZWo7XczVdoe0m0QDQ2W66shqGFLoYsrfxX9R4VxSCRTYfhhVaL0srtQIl5chVFlutv9H08ctErsts7lEk7ggvjTZd25GJ4oYHCUpec51eQH6udkxFptYicS1MIDaxKXZHIVUgrjCoyQDIDTSQ0UIFMJhe5UsyUdjSV0GVh0tRCCUXmVcwvdJmUKnIj7oVHIudDQhfAqFG5lgKbJe0goRUYTWSKwKVjGqG1+qu1yhqFRkrcrFFZiWmEBkqXmkQ2H6YSGtAeOTTCJV5KjHQuZsB0QsvkRmutGXr1xijnYTZMKzSwLLWyK63WEunpuiORa4uphVbSSJFI4vrREkI3SigSuf6YWuhGXQRKIjcO0/54faPmJ5PMjcW0QhOtCQlNmAoSmjAVphaa8tnWw9RCE60HCU2YClMKbbRbChD1w5RCE60LCU2YCtMKTT0crYlphSZaExKaMBWmFJrSjdbFlEITrQsJTZgKEpowFSQ0YSpIaMJUkNCEqSChCVNBQhOmgoQmTAUJTZgKEpowFSQ0YSpIaMJUkNCEqSChCVNBQhOmgoQmTAUJTZgKEpowFSQ0YSpIaMJUkNCEqSChCVNBQhOmwpA/67aRc2B/39a89RKAmCRiWkjinWQET0Vm8T+JYNY+/+I9Fzc4u3TV80fzx/FibCGz/CneiRucXdhhc2OdxYYuC4eoKGJcSOC1RBB/H57BqXSiavVpwQC4wdmFW5w+bOGd6GJ5SJDgF9M4mIzgqcgcXooHCpZ1sxbc3t6PnQ4v1nM2CJBwIh3Hi9EFPBqeQUwSq1rOKBhSaDUYAE6GxQhnxwhnx03OLty7NIEfhqYrPradYfG/vVvy1rtZC7awTmzhndjd1oMb/Efxes6HqFb8g3cEtzhz73XNYK3FirUOK3Y6PPhBaBr3L01k7bGes+MX3edhwGLNWr+Nb8O2jjZ82enDTv9hzAqpqpQzEozLMygByPqhd/fkWMNOCMiP0I9FZnFn4CRYABdZ2/G8bxM87PJnMS6JWD/1DiKSoHncA33bsIGzZ5Y/e/Z9fJCKAgBsDIuXu8/DjyOzeCsRxmkhgS6Wwx2ufvxxe1+mzMFkBJ+f/UDX/1GsPi1+1+bCK93nZ5Z/FlvAnYFTsDIM/sk7gsts7sy2C2cO4UQ6DgDgwOA3vRdgC+8EALwaX8JtgROwgsGTXRtwsbV9eX1iCV+aO5I5RrnlGkkhZ5sqhxYB7E+G8Xx0PrPOzrDYxNvVC62ww+bOkuu3iWCWXAlJxBWzH+InkTkcS8cQk0RMCkncvTiOSSGZ2W+jjrr01KeFLJbMd4KT8IspTAlJ/E1oKmvbBYp9r3V6s8revTiOWSGFSSGJ+xSR/ApbR9aHotxyRqOphFYjIUma+3yjvTdr+UehmbLqmkgntXeqQn3FvtYZMFnLZxX7Xu9Yzef9YgrH0rHM8v5kGCnFa3Wdw1txOaPBhgITDJCdZihDuZFYTjnacL2iEXY8Hcdhjci3xmLFNQ5PZvnjdBwvqzSmZDgwGOJseKhzOJNTCpDwV8FJzfMsp75cXo4vZjVA73EPoIvlsMZixbdc/Zn1+5NhjCVDmeULrW2Z56dzPnwpScJZcVX+i1bSiErKNYpC6UYoMME0RaPw1rYe3NrWk7f+3WQEuxc+hla7++ttPeAUUe3R8AzUYrpaD8v7qSjuDJzE28mw5vmWUp8acUnEF+c+xHc6hnCd04trHcsP5fZnon7sWZrIOnafhc88DxZoVyyJ6cwHVLlvueWMRlOnHCOcHV+wdxTdhwODXW3dmeWAmMbTkbmS69rCO7G3cwj9OT0AtaoPAPosVvRb+KwPh4yVYbHWYkUXuyqXnWFhUewrFEjF0gr92xlLReWMSFNEaLmXAwDWWWz4XucQft/hgYu14KHOYZxIx/Hr+FLBsjsdniwJH4vMFu1LPZaOwT05BivDYJ3FhlvbevDnK1/xl1jb8dOujdhRpJdDb32n1myHl81/+b8w+yHeToaxiXfgle7z4WCWY84/h8/iu8EzsDDA3o4h3OjswtX2Tlzc047fmXkPfjGFuCRCgJSR08LkfxB4RQwLr0TicssZkawI3Qx59GkhgdtX5JbZXSAdkVE2zlKShH8Mn9VVT1JaHlC4b2kC/xlbzX8vsrZl9SpUq75c/qS9LyNzQEzjL5bG4RdTOCukcMfiSQgrEbOL5bC7ffX/n1E0EDsKRFI3aym4b7nlGkGxLmYWWE6m63tKlTEnphBVRL1hrnBX2kbOgcsVXUwvxOYxLejrpVByKBXJWs4deKh2fQBwruJ/mhSSWb0MIVHAvJDOLCu7Bw8mV891HWfLOibPMOhVpCjvKNoD5ZYzCrLDTZFy5NJj4eFkFF+BYuGvwNvasyP3D8vsqsvtE54RC0eoUuobnjpQtM6g4n8asFjBM0xGahdrQZeFK7jvC7F57FzpYeliOWzmHTiSWu6Cu8TaDl6RTvy7Yhi+3HJGI69RaPS0Y8BixSOd67PW7Ysv5u3nZFh8xbnaOHstEcyLtEoe6hzGQ53D+LzNjQGLFTaGxRBnw7c71uFLit6Fo6kYDiXzj1NqfVoo52h4WA57O4bQxXLotfB4pHN9ViPuZcX//2J0Ae8rujH/unMIPRYeay1WPNgxmFn/amIJrymG8MstV2+0RrSzUg2jDIOrdZ0V4u1kGDvnDuc1vHa39eARz6r4t8wfwy9j6n3BeiYZnRGSuN5/BIdTsbxtpdanhQUMnvFtwO/ZPUX3ezIyhz8LfJK1Tm1OhsyRVAx/4D+cNSBTSbl6otb/LK/TFFpZsF4UEzolSViU0vgoFcN/xBbwRGQ2K7+Ueb13C7aupAon0nFsnzlUtL/aw3L4Q4cXOx0ebODs6LdYwQJYENM4korhpfginozMZuXuldSnBwbATU4fvuzswha+DV0sBwnLbYh3kxE8HZ3Dz1U+NG7WgjtWZs0NczZIWB7geTE6jx9pzLYrp1w9UPNSVWjAOFGaIHLRis5AkYEVo+fSRGuhN8DmCa3WhUdSE41Czb1CrhYd+qZUgzAaWk6qDqjIuTSQH+4pvyZqiVpEVrqmlkkUHSFU6/UoVlGzs9PrGb+swzXzs/nA0BvBUJ+NZYVvDw0cYAHp+2emt8wkU87NTsfi7t7uox9Eot6nZv0bzrHbg9d4O0/3WfkoAyAsiNybwVDfb5aC/QCwd/3gWyyyJ9yNhcI9L/gX1uduFySJWUwLtrFQuEcu/83+3o+G7bbMHNEHJia3RwSxKQfFtCjmmlpDUEnRFyUUmGBcnkEpNyoXOgmzSH0qnnBf1uGaWW+3hd4IhvqGbNawLNt6uy00k0w516/IdTKecPEMI+7q9R0LCyL/vdNT2wRIzPlO52KHxZI35q0l4gMTk9slCfhGf8+Ra7ydE0FB4A+GI76/mz57PgDcO7j2YKHjmoVKZQZKmD5qFmG1OJmIu4BleZf/2kMRQeSmksm29Xb78jrb8rZTiYTLw3EJO8sKEiQmIUmWiCDyb4fC3f+1uLS2nPqjosidiMXdADBgs5Y/1NiiaH5tyVG6HidjBCKCyM2lUo5uno/5eC4+bLeFxhMJ10I6bdvidC5wDCMO2KzhpChZppJJJwtGCgkC383zsT2Da9+ZTCTbjsXiHW8GQ70xMTsa7xkcyEzgeG5u/pz94Uh3bv1Olk2POOxBAJhMJNtyt7cyeibR6crDtFIPs0Xvk/GEq5vnY+fa7cF1Nmv4V4GlgYV02nap2zXz6TbnvIVhpE/i8XZRAiNCYh6dOvupKzrdU5scjsVhuy00bLeFtrY5F75/ZjrrvghaKceewYEDogRmUUhbXwksrjsYjuTew6AlcU+O6Z4RqrthUUxqedksYp+MJ1yXuNpnL+1wzfAMI56Kx13z6bQNAHZ0uqcB4FQ84ZL3X0inbc+vNPAGbdbwN9f0fdRn5aMOlhVioqj78g4zN/aKoZU7lzK9uaQXTyl1oRMxS+Pw5Iqs3TwfS0kSeyaZahMkiZlLpezdPB8DgJOJ5X28HJe4xts58UYw1DeVTDmTkmQRJIkJCiJfisytitY3fqlz9UuOBsqcupDYZojWgXTatpgWrJ2cJTmRSLQLksQAwMl4wt3N83FRAjMRT7QDQFKSWAfLpr/W4zvuZNl0SpLY04lE+88XFgeL16Kf3b3dRzc7HYvy8p7BgQNLgmD97sSZC6tVR73Rk7qWc+FJRVeqqA2+KGlmsYnqU8mgiR4qvvQqtwdET18i0VqU4kSllwNW5VrCUqRWQoKbk3Lf/2pc21rVi2ML9VfTLD1CSaEgVs2LtGtytbfaQAzJ3ZqofRPX4m4DNb19gdYIIwluTrRSyVreNqNu9+NopeFzIp963fuloTeYIcnNSSNvXPT/TLbFeoW0b+UAAAAASUVORK5CYII=">
+<link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAYAAAA9zQYyAAAVVklEQVR4nO2deXAk5XmHf93TPZc0I81odO1qJS1iDzC7a1iCHBvwggtTIZuY29iuynopUynnAFwUleLIlovC3sQFceHY5DThMDiBghDHNuCNQ2yORLDLslx7sexKq5W00kgjzX11d/6QetRz9HTP3dPzPlVTmj6+/lozz7zzfkf3MGggLs+glLsuGPCtacS5EOXj9vinlMuhwATTqHPh6lVRIXlV0LsfYVAKvdf1krymlWhJHBwYzV/5/on+Wp0PUSO2jEwrF92TY0V3r6XcNYnQaiIXFDgfitBNTu77nCu47EctxK6q0AVzYn0SEyZG6YBS7lqIXZUD5YqsV+JCX03BgK+3GudE1A+3x39WuVzu+18NsSs+QCkya+VWAAndjOQKnUspTlQqdUWFlTKrnbQeiZUEA76eSs6JqD9uj39W7756PKlE6rIK6onKpYqcORYJ3XSUIrSMHmfKEbvkAlpRuVyRM8cM+LorOgBRd9we/1y5ZbUcKlVqtpSday0z0XoU7BhQuFXCgByAEiJ0MZmrKXIw4PNV7WBEXXB7/P5qHKdYkNQbqXVFaD2NP4KolGLRWm+k1hRaj8xVllyiR9M9qoKWX3qk1p1DU2QmmoGiQsufiDrL3OhoQ48GRehi6I3SqnM5SmldmrF3477P+X4hMssfeIuEdGdCmLtkJv7S5ZOx53K3y4zOxH957cfhv83dzotS0hsXp66ciP50qz/xWz3l0yzDv7rO8ZVD3bYdizZLt02QoucsJt+7ejz6uC8mnKn9K1B/3JNjuoKnyzMoqTUSCwqtljfL4qpNNqkSdfnE6+X+sYWbGUmSfnxBx96XhttudSdE/6fnEv+t3N6WEoPFykd4pvMHF3oefXaT6+6RpdRB5f5q5Z/Z7Lr3sNf6mcsnY8/tmIz+22kXv+npza6//KTTuvX2g4E/7UiIZff9GplcqZXLwYHRjG9qUhdNOYoNU8qPVsCZlkIjS6lDADDp4jaUWr4nKky4E4JfYMAt2VjNgaPTLm7TYa/1M+0pMXD1eORxR1oKbwwkD1x8Nv5KlGPcr69xXFfO/9EsFPNLK4LnRWi1VKOO8hoqQgNAlGPaT3Tw2wBgbTh9HIpzfHDU+6z8/Mbj4Ye3n43/Krf8rNOyLmiz+DoSor8nKkxolT/Tvvyh6Y0I46yEtLx9TUT4GABWthvudaoVaqlIoSitmkPXOK1oGh4c9T7LShA6E8LsF8ejj184m/i1cvtKyrBUrDwAWAUp9tUjwQc5UUqWUF7KWWjYtXqNRi31yCVL6Ab1auRiqMhz/9jCTcWEhUZL/963Fm75pIPf9q+bXPc8s9l937feCdxmE6RosfJrw+mjADDrtAyJDFhWggAA022Wc1a2HytWZysgS50bpTX7oVs5OlcDVoKwbS7x6vnzyTeXbGz362sdN2iVWRdKHz1vIfl/ISvr3TfUtivOMe3HO/nt+3vtVzvTUvDSqdgL9Th3o6HHxUyELnUSSA0xynnIFI3AD456n5Ofb15Iju36KHh/ofJXno7+5KMu62dfX+O47nNTsee1jv/VI6EHXl3n+Nq73bYrX1vruNEmSLGNgeTbV49HH+tIiCVP1zQzyijNKFcCjc+dgwGfu+6VEhXh9vhVuy1rQSFHZaHrdl+OEjBahCaaCBYwVLpBEGUhO5zVKGx0urFCo+cl0KP0R11RupnbI0cpB2EqSroEiyCMDglNmArGKN11MsGAz9mwyomycHv8Ue29qk8hZylCE6aCGoWEqSChCVNBKQdhKhgJF9kafRIEUS040Fc8YSIo5SBMBUVowlSQ0ISpoJSDMBUkNGEqKOUgTAVF6CZizLd60xmiMBShm4Ax3/J9OVag96sIJLSBGfNBLLCa3q8iGHFyUsujIjKhAxLaQJDIlcNIuKjR59DSjPlKTyFG/a1700YtOLfHb6hLsFqFfZbyf71Ofs9anULOUspRZyoRWY3gwnjmuds7VPXjNxMkdJ2ohchEPiR0jam1yBSdsyGhawRF5MZAQleZeopM0TkfmstRJfZZfKaNypnfNlF8gIwKRegKMYLE5UTnor+j896zeauCZdZTb0joMmm0yOVGy4zIBaRVoxlEliGhS6DREsuUeh4Fo/HWm3VJ3UwyAyS0Lowisszo3IHM82LCVfLzfM0msgw1CovQrA294MCotsx7dz2MrTcX3NSsMgMUoQtiZInVorPuaLx318Oq27be3PTzeEhoBUYWWQ1dIudKfM8Td2Wey7m0CWQGSOgsrhL8hpZ6tH8EcpowNn1CX1oho5Q4F5PIDJDQeRhR6tH+kczzsekTWc+V2zLoFRnmmypMQhfACFLniqoUOXd9Zt8WFlmGhFahUVKrRWPV/R9/QD0/LoBZRZYhoYtQT6krEXns63vuKph6KDC7yDIktAa1lrpSkZVlC0ndKiLLkNA6qLbUevPjrDIqIuceRz52q4ksQ0LrpBpSV5ofq4mctc/0CVwl+Ms5PVNAQpdAuVJXK63Qyz6Lr2WlJqFLpBSp6y2yklaVmoQug2JS1yo/JvRBQpdJrtT1yI9LpRWjNAldAVcJ/qz5FEaMxq0mNQldAbLMRhRZSStJTUKXSO4MNy2ZjZIft4rUDRc6ODDaFIMApVzOVI/8uBxaQeqGC+2eHMvIYjSx9Ug82j+SidJGicbFMLvUDRcaWJU6ODBqiJGuUi8ubQaRlZhZakMIDaxKPdo/gn3Ty+vq/aKXfJW0Yv5xM4jcChhGaCVyn+6+6dpLXYnEAIB7nrhLTy+H0TBrlDaU0Mp8GkBNo3VFImtMom8WzCi1oYQGCksNoGpik8irjM4dQHDleTPfi0OJ4YQG8qUGVnsT5OHmUsQu6w5CJhbZzDAuz6BhfzRITUQ5Z1WTWpZe67KkPIrdv0KDZsqjla9bM99juul+NKhQpAZWo7XczVdoe0m0QDQ2W66shqGFLoYsrfxX9R4VxSCRTYfhhVaL0srtQIl5chVFlutv9H08ctErsts7lEk7ggvjTZd25GJ4oYHCUpec51eQH6udkxFptYicS1MIDaxKXZHIVUgrjCoyQDIDTSQ0UIFMJhe5UsyUdjSV0GVh0tRCCUXmVcwvdJmUKnIj7oVHIudDQhfAqFG5lgKbJe0goRUYTWSKwKVjGqG1+qu1yhqFRkrcrFFZiWmEBkqXmkQ2H6YSGtAeOTTCJV5KjHQuZsB0QsvkRmutGXr1xijnYTZMKzSwLLWyK63WEunpuiORa4uphVbSSJFI4vrREkI3SigSuf6YWuhGXQRKIjcO0/54faPmJ5PMjcW0QhOtCQlNmAoSmjAVphaa8tnWw9RCE60HCU2YClMKbbRbChD1w5RCE60LCU2YCtMKTT0crYlphSZaExKaMBWmFJrSjdbFlEITrQsJTZgKEpowFSQ0YSpIaMJUkNCEqSChCVNBQhOmgoQmTAUJTZgKEpowFSQ0YSpIaMJUkNCEqSChCVNBQhOmgoQmTAUJTZgKEpowFSQ0YSpIaMJUkNCEqSChCVNBQhOmwpA/67aRc2B/39a89RKAmCRiWkjinWQET0Vm8T+JYNY+/+I9Fzc4u3TV80fzx/FibCGz/CneiRucXdhhc2OdxYYuC4eoKGJcSOC1RBB/H57BqXSiavVpwQC4wdmFW5w+bOGd6GJ5SJDgF9M4mIzgqcgcXooHCpZ1sxbc3t6PnQ4v1nM2CJBwIh3Hi9EFPBqeQUwSq1rOKBhSaDUYAE6GxQhnxwhnx03OLty7NIEfhqYrPradYfG/vVvy1rtZC7awTmzhndjd1oMb/Efxes6HqFb8g3cEtzhz73XNYK3FirUOK3Y6PPhBaBr3L01k7bGes+MX3edhwGLNWr+Nb8O2jjZ82enDTv9hzAqpqpQzEozLMygByPqhd/fkWMNOCMiP0I9FZnFn4CRYABdZ2/G8bxM87PJnMS6JWD/1DiKSoHncA33bsIGzZ5Y/e/Z9fJCKAgBsDIuXu8/DjyOzeCsRxmkhgS6Wwx2ufvxxe1+mzMFkBJ+f/UDX/1GsPi1+1+bCK93nZ5Z/FlvAnYFTsDIM/sk7gsts7sy2C2cO4UQ6DgDgwOA3vRdgC+8EALwaX8JtgROwgsGTXRtwsbV9eX1iCV+aO5I5RrnlGkkhZ5sqhxYB7E+G8Xx0PrPOzrDYxNvVC62ww+bOkuu3iWCWXAlJxBWzH+InkTkcS8cQk0RMCkncvTiOSSGZ2W+jjrr01KeFLJbMd4KT8IspTAlJ/E1oKmvbBYp9r3V6s8revTiOWSGFSSGJ+xSR/ApbR9aHotxyRqOphFYjIUma+3yjvTdr+UehmbLqmkgntXeqQn3FvtYZMFnLZxX7Xu9Yzef9YgrH0rHM8v5kGCnFa3Wdw1txOaPBhgITDJCdZihDuZFYTjnacL2iEXY8Hcdhjci3xmLFNQ5PZvnjdBwvqzSmZDgwGOJseKhzOJNTCpDwV8FJzfMsp75cXo4vZjVA73EPoIvlsMZixbdc/Zn1+5NhjCVDmeULrW2Z56dzPnwpScJZcVX+i1bSiErKNYpC6UYoMME0RaPw1rYe3NrWk7f+3WQEuxc+hla7++ttPeAUUe3R8AzUYrpaD8v7qSjuDJzE28mw5vmWUp8acUnEF+c+xHc6hnCd04trHcsP5fZnon7sWZrIOnafhc88DxZoVyyJ6cwHVLlvueWMRlOnHCOcHV+wdxTdhwODXW3dmeWAmMbTkbmS69rCO7G3cwj9OT0AtaoPAPosVvRb+KwPh4yVYbHWYkUXuyqXnWFhUewrFEjF0gr92xlLReWMSFNEaLmXAwDWWWz4XucQft/hgYu14KHOYZxIx/Hr+FLBsjsdniwJH4vMFu1LPZaOwT05BivDYJ3FhlvbevDnK1/xl1jb8dOujdhRpJdDb32n1myHl81/+b8w+yHeToaxiXfgle7z4WCWY84/h8/iu8EzsDDA3o4h3OjswtX2Tlzc047fmXkPfjGFuCRCgJSR08LkfxB4RQwLr0TicssZkawI3Qx59GkhgdtX5JbZXSAdkVE2zlKShH8Mn9VVT1JaHlC4b2kC/xlbzX8vsrZl9SpUq75c/qS9LyNzQEzjL5bG4RdTOCukcMfiSQgrEbOL5bC7ffX/n1E0EDsKRFI3aym4b7nlGkGxLmYWWE6m63tKlTEnphBVRL1hrnBX2kbOgcsVXUwvxOYxLejrpVByKBXJWs4deKh2fQBwruJ/mhSSWb0MIVHAvJDOLCu7Bw8mV891HWfLOibPMOhVpCjvKNoD5ZYzCrLDTZFy5NJj4eFkFF+BYuGvwNvasyP3D8vsqsvtE54RC0eoUuobnjpQtM6g4n8asFjBM0xGahdrQZeFK7jvC7F57FzpYeliOWzmHTiSWu6Cu8TaDl6RTvy7Yhi+3HJGI69RaPS0Y8BixSOd67PW7Ysv5u3nZFh8xbnaOHstEcyLtEoe6hzGQ53D+LzNjQGLFTaGxRBnw7c71uFLit6Fo6kYDiXzj1NqfVoo52h4WA57O4bQxXLotfB4pHN9ViPuZcX//2J0Ae8rujH/unMIPRYeay1WPNgxmFn/amIJrymG8MstV2+0RrSzUg2jDIOrdZ0V4u1kGDvnDuc1vHa39eARz6r4t8wfwy9j6n3BeiYZnRGSuN5/BIdTsbxtpdanhQUMnvFtwO/ZPUX3ezIyhz8LfJK1Tm1OhsyRVAx/4D+cNSBTSbl6otb/LK/TFFpZsF4UEzolSViU0vgoFcN/xBbwRGQ2K7+Ueb13C7aupAon0nFsnzlUtL/aw3L4Q4cXOx0ebODs6LdYwQJYENM4korhpfginozMZuXuldSnBwbATU4fvuzswha+DV0sBwnLbYh3kxE8HZ3Dz1U+NG7WgjtWZs0NczZIWB7geTE6jx9pzLYrp1w9UPNSVWjAOFGaIHLRis5AkYEVo+fSRGuhN8DmCa3WhUdSE41Czb1CrhYd+qZUgzAaWk6qDqjIuTSQH+4pvyZqiVpEVrqmlkkUHSFU6/UoVlGzs9PrGb+swzXzs/nA0BvBUJ+NZYVvDw0cYAHp+2emt8wkU87NTsfi7t7uox9Eot6nZv0bzrHbg9d4O0/3WfkoAyAsiNybwVDfb5aC/QCwd/3gWyyyJ9yNhcI9L/gX1uduFySJWUwLtrFQuEcu/83+3o+G7bbMHNEHJia3RwSxKQfFtCjmmlpDUEnRFyUUmGBcnkEpNyoXOgmzSH0qnnBf1uGaWW+3hd4IhvqGbNawLNt6uy00k0w516/IdTKecPEMI+7q9R0LCyL/vdNT2wRIzPlO52KHxZI35q0l4gMTk9slCfhGf8+Ra7ydE0FB4A+GI76/mz57PgDcO7j2YKHjmoVKZQZKmD5qFmG1OJmIu4BleZf/2kMRQeSmksm29Xb78jrb8rZTiYTLw3EJO8sKEiQmIUmWiCDyb4fC3f+1uLS2nPqjosidiMXdADBgs5Y/1NiiaH5tyVG6HidjBCKCyM2lUo5uno/5eC4+bLeFxhMJ10I6bdvidC5wDCMO2KzhpChZppJJJwtGCgkC383zsT2Da9+ZTCTbjsXiHW8GQ70xMTsa7xkcyEzgeG5u/pz94Uh3bv1Olk2POOxBAJhMJNtyt7cyeibR6crDtFIPs0Xvk/GEq5vnY+fa7cF1Nmv4V4GlgYV02nap2zXz6TbnvIVhpE/i8XZRAiNCYh6dOvupKzrdU5scjsVhuy00bLeFtrY5F75/ZjrrvghaKceewYEDogRmUUhbXwksrjsYjuTew6AlcU+O6Z4RqrthUUxqedksYp+MJ1yXuNpnL+1wzfAMI56Kx13z6bQNAHZ0uqcB4FQ84ZL3X0inbc+vNPAGbdbwN9f0fdRn5aMOlhVioqj78g4zN/aKoZU7lzK9uaQXTyl1oRMxS+Pw5Iqs3TwfS0kSeyaZahMkiZlLpezdPB8DgJOJ5X28HJe4xts58UYw1DeVTDmTkmQRJIkJCiJfisytitY3fqlz9UuOBsqcupDYZojWgXTatpgWrJ2cJTmRSLQLksQAwMl4wt3N83FRAjMRT7QDQFKSWAfLpr/W4zvuZNl0SpLY04lE+88XFgeL16Kf3b3dRzc7HYvy8p7BgQNLgmD97sSZC6tVR73Rk7qWc+FJRVeqqA2+KGlmsYnqU8mgiR4qvvQqtwdET18i0VqU4kSllwNW5VrCUqRWQoKbk3Lf/2pc21rVi2ML9VfTLD1CSaEgVs2LtGtytbfaQAzJ3ZqofRPX4m4DNb19gdYIIwluTrRSyVreNqNu9+NopeFzIp963fuloTeYIcnNSSNvXPT/TLbFeoW0b+UAAAAASUVORK5CYII=">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Share+Tech+Mono&family=Exo+2:wght@300;400;600;700&display=swap');
+:root {
+  --bg:#0d1117;--bg2:#090d14;--panel:#111827;--border:#1e3a5f;
+  --text:#d0e8ff;--dim:#4a7a9b;
+  --c1:#00f5ff;--c2:#39ff14;--c3:#4d9fff;--c4:#ff9500;
+  --c5:#df00ff;--c6:#ff2d55;--c7:#00ffc8;--c8:#ffe600;
+  --c9:#ff6b35;--c10:#a8ff3e;--c11:#ff3cac;--c12:#00bfff;
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+html,body{background:#0d1117!important;color:var(--text);font-family:'Exo 2',sans-serif;min-height:100vh;overflow-x:hidden;}
+body::before{content:'';position:fixed;inset:0;background:repeating-linear-gradient(0deg,transparent,transparent 3px,rgba(0,100,255,0.03) 3px,rgba(0,100,255,0.03) 4px);pointer-events:none;z-index:999;}
+
+/* ── HOME SCREEN ── */
+#homeScreen{min-height:100vh;background:#0d1117;display:flex;flex-direction:column;}
+.home-header{background:linear-gradient(135deg,#050a14,#0a1428);border-bottom:2px solid var(--c1);padding:20px 16px 16px;text-align:center;box-shadow:0 2px 30px rgba(0,245,255,0.15);}
+.home-header h1{font-family:'Orbitron',monospace;font-size:22px;font-weight:900;color:#fff;text-shadow:0 0 20px var(--c1);letter-spacing:3px;margin-bottom:4px;}
+.home-header p{font-family:'Share Tech Mono',monospace;font-size:11px;color:var(--dim);letter-spacing:2px;}
+.home-badge{display:inline-block;margin-top:8px;background:#001a2a;border:1px solid var(--c1);color:var(--c1);font-family:'Share Tech Mono',monospace;font-size:10px;padding:3px 10px;border-radius:4px;letter-spacing:1px;}
+
+.fleet-title{font-family:'Orbitron',monospace;font-size:11px;color:var(--dim);letter-spacing:3px;text-align:center;padding:18px 0 10px;}
+.fleet-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;padding:0 14px 20px;}
+.fleet-card{background:linear-gradient(135deg,#0a1428,#111827);border:1px solid var(--border);border-radius:14px;padding:18px 14px;cursor:pointer;transition:all .25s;position:relative;overflow:hidden;text-align:center;transition:transform .2s,box-shadow .2s;}
+.fleet-card-top{text-align:center;}
+.fleet-card::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,transparent,currentColor,transparent);opacity:0.6;}
+.fleet-card:active{transform:scale(.96);}
+.fleet-card:hover{box-shadow:0 0 24px rgba(255,255,255,0.15);transform:scale(1.02);}
+.fleet-reg{font-family:'Orbitron',monospace;font-size:18px;font-weight:900;color:var(--c1);text-shadow:0 0 10px var(--c1);letter-spacing:2px;}
+.fleet-sn{font-family:'Share Tech Mono',monospace;font-size:10px;color:var(--dim);margin-top:4px;letter-spacing:1px;}
+.fleet-type{font-family:'Exo 2',sans-serif;font-size:11px;color:var(--c2);margin-top:6px;font-weight:600;}
+.fleet-icon{font-size:24px;margin-bottom:6px;filter:drop-shadow(0 0 6px var(--c1));}
+
+/* ── APP SCREEN ── */
+#appScreen{display:none;flex-direction:column;min-height:100vh;background:#0d1117;}
+header{background:linear-gradient(135deg,#050a14,#0a1428);border-bottom:2px solid var(--c1);padding:12px 14px;position:sticky;top:0;z-index:100;box-shadow:0 2px 20px rgba(0,245,255,0.15);}
+.header-inner{display:flex;align-items:center;gap:10px;max-width:960px;margin:0 auto;}
+.back-btn{background:#001a2a;border:1px solid var(--c1);color:var(--c1);font-family:'Orbitron',monospace;font-size:11px;padding:6px 12px;border-radius:6px;cursor:pointer;}
+.header-titles h1{font-family:'Orbitron',monospace;font-size:16px;font-weight:900;color:#fff;text-shadow:0 0 10px var(--c1);letter-spacing:2px;}
+.header-titles p{font-family:'Share Tech Mono',monospace;font-size:10px;color:var(--dim);letter-spacing:1px;margin-top:2px;}
+.header-reg{margin-left:auto;background:#001a2a;border:1px solid var(--c1);color:var(--c1);font-family:'Orbitron',monospace;font-size:13px;font-weight:900;padding:5px 12px;border-radius:6px;text-shadow:0 0 8px var(--c1);}
+
+nav{background:var(--bg2);border-bottom:1px solid var(--border);overflow-x:auto;scrollbar-width:none;}
+nav::-webkit-scrollbar{display:none;}
+.nav-inner{display:flex;gap:2px;padding:5px 8px;max-width:960px;margin:0 auto;}
+.tab-btn{background:transparent;border:1px solid transparent;color:var(--dim);font-family:'Exo 2',sans-serif;font-size:9px;font-weight:700;padding:6px 9px;border-radius:6px;cursor:pointer;white-space:nowrap;transition:all .2s;display:flex;flex-direction:column;align-items:center;gap:2px;}
+.tab-btn .ti{font-size:13px;}
+.tab-btn.active{border-color:currentColor;background:rgba(255,255,255,0.06);text-shadow:0 0 8px currentColor;}
+
+main{max-width:960px;margin:0 auto;padding:14px 12px 50px;background:#0d1117;}
+.section{display:none;animation:fadeIn .3s ease;background:#0d1117;}
+.section.active{display:block;}
+@keyframes fadeIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+
+.section-title{font-family:'Orbitron',monospace;font-size:14px;font-weight:700;letter-spacing:2px;margin-bottom:14px;padding-bottom:10px;border-bottom:2px solid;display:flex;align-items:center;gap:8px;background:#0d1117;}
+#oxygen .section-title{color:var(--c1);border-color:var(--c1);}
+#tospd_dry .section-title{color:var(--c2);border-color:var(--c2);}
+#tospd_wet .section-title{color:var(--c3);border-color:var(--c3);}
+#stabtrim .section-title{color:var(--c4);border-color:var(--c4);}
+#n1 .section-title{color:var(--c5);border-color:var(--c5);}
+#antiskid .section-title{color:var(--c6);border-color:var(--c6);}
+#vref .section-title{color:var(--c7);border-color:var(--c7);}
+#apu .section-title{color:var(--c8);border-color:var(--c8);}
+#einop .section-title{color:var(--c9);border-color:var(--c9);}
+#vmbe .section-title{color:var(--c10);border-color:var(--c10);}
+#qturnaround .section-title{color:var(--c11);border-color:var(--c11);}
+#alteec .section-title{color:var(--c12);border-color:var(--c12);}
+
+.card{background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:16px;margin-bottom:14px;position:relative;overflow:hidden;}
+.card::before{content:'';position:absolute;top:0;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,var(--c1)33,transparent);}
+.card-label{font-family:'Share Tech Mono',monospace;font-size:11px;color:var(--dim);letter-spacing:1.5px;margin-bottom:12px;text-transform:uppercase;}
+.form-row{display:flex;gap:10px;margin-bottom:10px;flex-wrap:wrap;}
+.form-group{flex:1;min-width:115px;}
+.form-group label{display:block;font-family:'Share Tech Mono',monospace;font-size:10px;color:var(--dim);letter-spacing:1px;margin-bottom:5px;}
+.form-group select,.form-group input{width:100%;background:var(--bg2);border:1px solid var(--border);border-radius:7px;color:var(--text);font-family:'Share Tech Mono',monospace;font-size:15px;padding:8px 10px;outline:none;transition:border-color .2s;-webkit-appearance:none;}
+.form-group select option{background:var(--bg2);}
+
+.btn-compute{width:100%;border-radius:9px;font-family:'Orbitron',monospace;font-size:12px;font-weight:700;letter-spacing:2px;padding:12px;cursor:pointer;transition:all .2s;margin-top:6px;border:2px solid;}
+.btn-reset{width:100%;border-radius:9px;font-family:'Orbitron',monospace;font-size:10px;font-weight:700;letter-spacing:2px;padding:9px;cursor:pointer;transition:all .2s;margin-top:6px;border:1px solid var(--border);background:transparent;color:var(--dim);}
+.btn-reset:hover{border-color:var(--c6);color:var(--c6);}
+
+#oxygen .btn-compute{background:#001a2a;border-color:var(--c1);color:var(--c1);}
+#tospd_dry .btn-compute{background:#001a00;border-color:var(--c2);color:var(--c2);}
+#tospd_wet .btn-compute{background:#001028;border-color:var(--c3);color:var(--c3);}
+#stabtrim .btn-compute{background:#1a0f00;border-color:var(--c4);color:var(--c4);}
+#n1 .btn-compute{background:#140028;border-color:var(--c5);color:var(--c5);}
+#antiskid .btn-compute{background:#1a0008;border-color:var(--c6);color:var(--c6);}
+#vref .btn-compute{background:#001a14;border-color:var(--c7);color:var(--c7);}
+#apu .btn-compute{background:#1a1400;border-color:var(--c8);color:var(--c8);}
+#einop .btn-compute{background:#1a0800;border-color:var(--c9);color:var(--c9);}
+#vmbe .btn-compute{background:#0a1400;border-color:var(--c10);color:var(--c10);}
+#qturnaround .btn-compute{background:#1a0014;border-color:var(--c11);color:var(--c11);}
+#alteec .btn-compute{background:#00101a;border-color:var(--c12);color:var(--c12);}
+
+.result-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(125px,1fr));gap:8px;margin-top:12px;}
+.result-box{background:var(--bg2);border:2px solid var(--border);border-radius:10px;padding:11px 8px;text-align:center;}
+.result-label{font-family:'Share Tech Mono',monospace;font-size:10px;color:var(--dim);letter-spacing:1px;margin-bottom:5px;display:block;}
+.result-value{font-family:'Orbitron',monospace;font-size:22px;font-weight:700;}
+.result-unit{font-family:'Share Tech Mono',monospace;font-size:9px;color:var(--dim);margin-top:2px;}
+
+.rb-c1{border-color:var(--c1);}.rb-c1 .result-value{color:var(--c1);text-shadow:0 0 8px var(--c1);}
+.rb-c2{border-color:var(--c2);}.rb-c2 .result-value{color:var(--c2);text-shadow:0 0 8px var(--c2);}
+.rb-c3{border-color:var(--c3);}.rb-c3 .result-value{color:var(--c3);text-shadow:0 0 8px var(--c3);}
+.rb-c4{border-color:var(--c4);}.rb-c4 .result-value{color:var(--c4);text-shadow:0 0 8px var(--c4);}
+.rb-c5{border-color:var(--c5);}.rb-c5 .result-value{color:var(--c5);text-shadow:0 0 8px var(--c5);}
+.rb-c6{border-color:var(--c6);}.rb-c6 .result-value{color:var(--c6);text-shadow:0 0 8px var(--c6);}
+.rb-c7{border-color:var(--c7);}.rb-c7 .result-value{color:var(--c7);text-shadow:0 0 8px var(--c7);}
+.rb-c8{border-color:var(--c8);}.rb-c8 .result-value{color:var(--c8);text-shadow:0 0 8px var(--c8);}
+.rb-c9{border-color:var(--c9);}.rb-c9 .result-value{color:var(--c9);text-shadow:0 0 8px var(--c9);}
+.rb-c10{border-color:var(--c10);}.rb-c10 .result-value{color:var(--c10);text-shadow:0 0 8px var(--c10);}
+.rb-c11{border-color:var(--c11);}.rb-c11 .result-value{color:var(--c11);text-shadow:0 0 8px var(--c11);}
+.rb-c12{border-color:var(--c12);}.rb-c12 .result-value{color:var(--c12);text-shadow:0 0 8px var(--c12);}
+
+.warn-box{background:#1a0800;border:1px solid var(--c4);border-radius:8px;padding:10px 14px;font-family:'Share Tech Mono',monospace;font-size:11px;color:var(--c4);margin-top:8px;display:none;line-height:1.6;}
+.warn-box.show{display:block;}
+.info-box{background:var(--bg2);border:1px solid var(--border);border-radius:8px;padding:10px 14px;font-family:'Share Tech Mono',monospace;font-size:11px;color:var(--dim);margin-top:8px;line-height:1.7;}
+.info-green{border-color:var(--c2);color:var(--c2);background:#001a00;}
+.info-red{border-color:var(--c6);color:var(--c6);background:#1a0000;}
+.data-table{width:100%;border-collapse:collapse;margin-top:10px;font-family:'Share Tech Mono',monospace;font-size:12px;}
+.data-table th{background:var(--bg2);color:var(--dim);padding:7px 8px;text-align:center;border:1px solid var(--border);font-size:10px;letter-spacing:1px;}
+.data-table td{padding:6px 8px;text-align:center;border:1px solid var(--border);}
+.data-table tr:nth-child(even) td{background:rgba(0,0,0,0.2);}
+@media(max-width:480px){.result-grid{grid-template-columns:repeat(2,1fr);}.fleet-grid{grid-template-columns:repeat(2,1fr);}}
+</style>
+</head>
+<body>
+
+<!-- ══════════════ HOME SCREEN ══════════════ -->
+<div id="homeScreen">
+  <div class="home-header">
+    <div style="font-size:36px;filter:drop-shadow(0 0 10px var(--c1))">✈</div>
+    <h1>B737-800 NG</h1>
+    <p>CFM56-7B27 · FAA · CATEGORY C/N BRAKES</p>
+    <div class="home-badge">FCOM MAR 2023 · D6-27370-8D6-ALG</div>
+  </div>
+  <div class="fleet-title">SÉLECTIONNER UN APPAREIL</div>
+  <div class="fleet-grid">
+    <div class="fleet-card" onclick="openApp('7T-VKK','60747','YV381')" style="border-color:#00f5ff;background:linear-gradient(135deg,#001a2a,#001a2acc);">
+      <div class="fleet-card-top" style="background:#00f5ff22;margin:-16px -14px 12px;padding:10px 14px;border-bottom:1px solid #00f5ff44;">
+        <div style="font-size:22px;filter:drop-shadow(0 0 8px #00f5ff)">✈</div>
+      </div>
+      <div class="fleet-reg" style="color:#00f5ff;text-shadow:0 0 10px #00f5ff;">7T-VKK</div>
+      <div class="fleet-sn">MSN 60747</div>
+      <div class="fleet-type" style="color:#00f5ff99;">B737-800 WSFP1</div>
+      <div style="position:absolute;bottom:8px;right:10px;font-family:'Share Tech Mono',monospace;font-size:9px;color:#00f5ff55;">YV381</div>
+    </div>
+    <div class="fleet-card" onclick="openApp('7T-VKL','60748','YV382')" style="border-color:#39ff14;background:linear-gradient(135deg,#001a00,#001a00cc);">
+      <div class="fleet-card-top" style="background:#39ff1422;margin:-16px -14px 12px;padding:10px 14px;border-bottom:1px solid #39ff1444;">
+        <div style="font-size:22px;filter:drop-shadow(0 0 8px #39ff14)">✈</div>
+      </div>
+      <div class="fleet-reg" style="color:#39ff14;text-shadow:0 0 10px #39ff14;">7T-VKL</div>
+      <div class="fleet-sn">MSN 60748</div>
+      <div class="fleet-type" style="color:#39ff1499;">B737-800 WSFP1</div>
+      <div style="position:absolute;bottom:8px;right:10px;font-family:'Share Tech Mono',monospace;font-size:9px;color:#39ff1455;">YV382</div>
+    </div>
+    <div class="fleet-card" onclick="openApp('7T-VKM','60749','YV383')" style="border-color:#ff2d55;background:linear-gradient(135deg,#1a0008,#1a0008cc);">
+      <div class="fleet-card-top" style="background:#ff2d5522;margin:-16px -14px 12px;padding:10px 14px;border-bottom:1px solid #ff2d5544;">
+        <div style="font-size:22px;filter:drop-shadow(0 0 8px #ff2d55)">✈</div>
+      </div>
+      <div class="fleet-reg" style="color:#ff2d55;text-shadow:0 0 10px #ff2d55;">7T-VKM</div>
+      <div class="fleet-sn">MSN 60749</div>
+      <div class="fleet-type" style="color:#ff2d5599;">B737-800 WSFP1</div>
+      <div style="position:absolute;bottom:8px;right:10px;font-family:'Share Tech Mono',monospace;font-size:9px;color:#ff2d5555;">YV383</div>
+    </div>
+    <div class="fleet-card" onclick="openApp('7T-VKN','60750','YV384')" style="border-color:#ff9500;background:linear-gradient(135deg,#1a0f00,#1a0f00cc);">
+      <div class="fleet-card-top" style="background:#ff950022;margin:-16px -14px 12px;padding:10px 14px;border-bottom:1px solid #ff950044;">
+        <div style="font-size:22px;filter:drop-shadow(0 0 8px #ff9500)">✈</div>
+      </div>
+      <div class="fleet-reg" style="color:#ff9500;text-shadow:0 0 10px #ff9500;">7T-VKN</div>
+      <div class="fleet-sn">MSN 60750</div>
+      <div class="fleet-type" style="color:#ff950099;">B737-800 WSFP1</div>
+      <div style="position:absolute;bottom:8px;right:10px;font-family:'Share Tech Mono',monospace;font-size:9px;color:#ff950055;">YV384</div>
+    </div>
+    <div class="fleet-card" onclick="openApp('7T-VKO','60751','YV385')" style="border-color:#df00ff;background:linear-gradient(135deg,#140028,#140028cc);">
+      <div class="fleet-card-top" style="background:#df00ff22;margin:-16px -14px 12px;padding:10px 14px;border-bottom:1px solid #df00ff44;">
+        <div style="font-size:22px;filter:drop-shadow(0 0 8px #df00ff)">✈</div>
+      </div>
+      <div class="fleet-reg" style="color:#df00ff;text-shadow:0 0 10px #df00ff;">7T-VKO</div>
+      <div class="fleet-sn">MSN 60751</div>
+      <div class="fleet-type" style="color:#df00ff99;">B737-800 WSFP1</div>
+      <div style="position:absolute;bottom:8px;right:10px;font-family:'Share Tech Mono',monospace;font-size:9px;color:#df00ff55;">YV385</div>
+    </div>
+    <div class="fleet-card" onclick="openApp('7T-VKP','60752','YV386')" style="border-color:#00ffc8;background:linear-gradient(135deg,#001a14,#001a14cc);">
+      <div class="fleet-card-top" style="background:#00ffc822;margin:-16px -14px 12px;padding:10px 14px;border-bottom:1px solid #00ffc844;">
+        <div style="font-size:22px;filter:drop-shadow(0 0 8px #00ffc8)">✈</div>
+      </div>
+      <div class="fleet-reg" style="color:#00ffc8;text-shadow:0 0 10px #00ffc8;">7T-VKP</div>
+      <div class="fleet-sn">MSN 60752</div>
+      <div class="fleet-type" style="color:#00ffc899;">B737-800 WSFP1</div>
+      <div style="position:absolute;bottom:8px;right:10px;font-family:'Share Tech Mono',monospace;font-size:9px;color:#00ffc855;">YV386</div>
+    </div>
+    <div class="fleet-card" onclick="openApp('7T-VKQ','60753','YV387')" style="border-color:#ffe600;background:linear-gradient(135deg,#1a1400,#1a1400cc);">
+      <div class="fleet-card-top" style="background:#ffe60022;margin:-16px -14px 12px;padding:10px 14px;border-bottom:1px solid #ffe60044;">
+        <div style="font-size:22px;filter:drop-shadow(0 0 8px #ffe600)">✈</div>
+      </div>
+      <div class="fleet-reg" style="color:#ffe600;text-shadow:0 0 10px #ffe600;">7T-VKQ</div>
+      <div class="fleet-sn">MSN 60753</div>
+      <div class="fleet-type" style="color:#ffe60099;">B737-800 WSFP1</div>
+      <div style="position:absolute;bottom:8px;right:10px;font-family:'Share Tech Mono',monospace;font-size:9px;color:#ffe60055;">YV387</div>
+    </div>
+    <div class="fleet-card" onclick="openApp('7T-VKR','60754','YV388')" style="border-color:#ff6b35;background:linear-gradient(135deg,#1a0800,#1a0800cc);">
+      <div class="fleet-card-top" style="background:#ff6b3522;margin:-16px -14px 12px;padding:10px 14px;border-bottom:1px solid #ff6b3544;">
+        <div style="font-size:22px;filter:drop-shadow(0 0 8px #ff6b35)">✈</div>
+      </div>
+      <div class="fleet-reg" style="color:#ff6b35;text-shadow:0 0 10px #ff6b35;">7T-VKR</div>
+      <div class="fleet-sn">MSN 60754</div>
+      <div class="fleet-type" style="color:#ff6b3599;">B737-800 WSFP1</div>
+      <div style="position:absolute;bottom:8px;right:10px;font-family:'Share Tech Mono',monospace;font-size:9px;color:#ff6b3555;">YV388</div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════ APP SCREEN ══════════════ -->
+<div id="appScreen">
+<header>
+  <div class="header-inner">
+    <button class="back-btn" onclick="goHome()">← FLOTTE</button>
+    <div class="header-titles">
+      <h1>B737-800 · PERFO</h1>
+      <p>CFM56-7B27 · FAA · CAT C/N</p>
+    </div>
+    <div class="header-reg" id="currentReg">-</div>
+  </div>
+</header>
+<nav>
+  <div class="nav-inner">
+    <button class="tab-btn active" style="color:var(--c1)" onclick="showTab('oxygen',this)"><span class="ti">🫁</span>O₂</button>
+    <button class="tab-btn" style="color:var(--c2)" onclick="showTab('tospd_dry',this)"><span class="ti">🛫</span>TO DRY</button>
+    <button class="tab-btn" style="color:var(--c3)" onclick="showTab('tospd_wet',this)"><span class="ti">💧</span>TO WET</button>
+    <button class="tab-btn" style="color:var(--c4)" onclick="showTab('stabtrim',this)"><span class="ti">⚖️</span>STAB</button>
+    <button class="tab-btn" style="color:var(--c5)" onclick="showTab('n1',this)"><span class="ti">🔧</span>%N1</button>
+    <button class="tab-btn" style="color:var(--c6)" onclick="showTab('antiskid',this)"><span class="ti">🛑</span>ANTI-SKD</button>
+    <button class="tab-btn" style="color:var(--c7)" onclick="showTab('vref',this)"><span class="ti">🛬</span>VREF</button>
+    <button class="tab-btn" style="color:var(--c8)" onclick="showTab('apu',this)"><span class="ti">⚡</span>APU</button>
+    <button class="tab-btn" style="color:var(--c9)" onclick="showTab('einop',this)"><span class="ti">⚠️</span>ENG INOP</button>
+    <button class="tab-btn" style="color:var(--c10)" onclick="showTab('vmbe',this)"><span class="ti">🔥</span>VMBE</button>
+    <button class="tab-btn" style="color:var(--c11)" onclick="showTab('qturnaround',this)"><span class="ti">⏱️</span>Q-TURN</button>
+    <button class="tab-btn" style="color:var(--c12)" onclick="showTab('alteec',this)"><span class="ti">⚙️</span>ALT EEC</button>
+  </div>
+</nav>
+<main>
+
+<!-- OXYGEN -->
+<div class="section active" id="oxygen">
+  <div class="section-title">🫁 Flight Crew Oxygen Requirements</div>
+  <div class="card">
+    <div class="card-label">Paramètres</div>
+    <div class="form-row">
+      <div class="form-group"><label>BOTTLE TEMP (°C)</label><input type="number" id="o2_temp" value="20" min="-10" max="50"></div>
+      <div class="form-group"><label>NB CREW USING O₂</label><select id="o2_crew"><option value="2">2</option><option value="3">3</option><option value="4">4</option></select></div>
+      <div class="form-group"><label>CYLINDER SIZE</label><select id="o2_cyl"><option value="76">76 Cu.Ft</option><option value="114">114/115 Cu.Ft</option></select></div>
+    </div>
+    <button class="btn-compute" onclick="computeOxygen()">▶ CALCULER</button>
+    <button class="btn-reset" onclick="resetSection('oxygen')">↺ RESET</button>
+    <div class="result-grid" id="o2_result" style="display:none">
+      <div class="result-box rb-c1"><span class="result-label">PRESSION REQUISE</span><div class="result-value" id="o2_psi">-</div><div class="result-unit">PSI</div></div>
+    </div>
+    <div class="info-box" style="margin-top:10px;">ℹ Interpolation linéaire · -10°C à +50°C · 2 à 4 crew</div>
+  </div>
+</div>
+
+<!-- TO DRY -->
+<div class="section" id="tospd_dry">
+  <div class="section-title">🛫 Takeoff Speeds · Dry Runway</div>
+  <div class="card">
+    <div class="card-label">Paramètres — B737-800WSFP1/CFM56-7B27</div>
+    <div class="form-row">
+      <div class="form-group"><label>WEIGHT (1000 KG)</label><input type="number" id="dry_wt" value="70" min="40" max="90" step="0.1"></div>
+      <div class="form-group"><label>FLAPS</label><select id="dry_flaps"><option value="1">1</option><option value="5">5</option><option value="10">10</option><option value="15">15</option><option value="25">25</option></select></div>
+    </div>
+    <div class="form-row">
+      <div class="form-group"><label>OAT (°C)</label><input type="number" id="dry_oat" value="20" min="-60" max="70"></div>
+      <div class="form-group"><label>PRESS ALT (1000 FT)</label><input type="number" id="dry_alt" value="0" min="-2" max="10" step="0.5"></div>
+    </div>
+    <div class="form-row">
+      <div class="form-group"><label>SLOPE (%) neg=descente</label><input type="number" id="dry_slope" value="0" min="-2" max="2" step="0.5"></div>
+      <div class="form-group"><label>WIND (KTS) neg=face</label><input type="number" id="dry_wind" value="0" min="-15" max="40"></div>
+    </div>
+    <button class="btn-compute" onclick="computeToSpeedsDry()">▶ CALCULER V1 / VR / V2</button>
+    <button class="btn-reset" onclick="resetSection('tospd_dry')">↺ RESET</button>
+    <div class="result-grid" id="dry_result" style="display:none">
+      <div class="result-box rb-c2"><span class="result-label">V1</span><div class="result-value" id="dry_v1">-</div><div class="result-unit">KIAS</div></div>
+      <div class="result-box rb-c4"><span class="result-label">VR</span><div class="result-value" id="dry_vr">-</div><div class="result-unit">KIAS</div></div>
+      <div class="result-box rb-c5"><span class="result-label">V2</span><div class="result-value" id="dry_v2">-</div><div class="result-unit">KIAS</div></div>
+      <div class="result-box rb-c1"><span class="result-label">V1(MCG)</span><div class="result-value" id="dry_v1mcg">-</div><div class="result-unit">KIAS</div></div>
+    </div>
+    <div class="warn-box" id="dry_warn"></div>
+  </div>
+</div>
+
+<!-- TO WET -->
+<div class="section" id="tospd_wet">
+  <div class="section-title">💧 Takeoff Speeds · Wet Runway</div>
+  <div class="card">
+    <div class="card-label">Paramètres piste mouillée</div>
+    <div class="form-row">
+      <div class="form-group"><label>WEIGHT (1000 KG)</label><input type="number" id="wet_wt" value="70" min="40" max="90" step="0.1"></div>
+      <div class="form-group"><label>FLAPS</label><select id="wet_flaps"><option value="1">1</option><option value="5">5</option><option value="10">10</option><option value="15">15</option><option value="25">25</option></select></div>
+    </div>
+    <div class="form-row">
+      <div class="form-group"><label>OAT (°C)</label><input type="number" id="wet_oat" value="20" min="-60" max="70"></div>
+      <div class="form-group"><label>PRESS ALT (1000 FT)</label><input type="number" id="wet_alt" value="0" min="-2" max="10" step="0.5"></div>
+    </div>
+    <div class="form-row">
+      <div class="form-group"><label>SLOPE (%)</label><input type="number" id="wet_slope" value="0" min="-2" max="2" step="0.5"></div>
+      <div class="form-group"><label>WIND (KTS)</label><input type="number" id="wet_wind" value="0" min="-15" max="40"></div>
+    </div>
+    <button class="btn-compute" onclick="computeToSpeedsWet()">▶ CALCULER V1 / VR / V2</button>
+    <button class="btn-reset" onclick="resetSection('tospd_wet')">↺ RESET</button>
+    <div class="result-grid" id="wet_result" style="display:none">
+      <div class="result-box rb-c3"><span class="result-label">V1</span><div class="result-value" id="wet_v1">-</div><div class="result-unit">KIAS</div></div>
+      <div class="result-box rb-c4"><span class="result-label">VR</span><div class="result-value" id="wet_vr">-</div><div class="result-unit">KIAS</div></div>
+      <div class="result-box rb-c5"><span class="result-label">V2</span><div class="result-value" id="wet_v2">-</div><div class="result-unit">KIAS</div></div>
+      <div class="result-box rb-c1"><span class="result-label">V1(MCG)</span><div class="result-value" id="wet_v1mcg">-</div><div class="result-unit">KIAS</div></div>
+    </div>
+    <div class="warn-box" id="wet_warn"></div>
+  </div>
+</div>
+
+<!-- STAB TRIM -->
+<div class="section" id="stabtrim">
+  <div class="section-title">⚖️ Stab Trim Setting · Max Takeoff Thrust</div>
+  <div class="card">
+    <div class="card-label">Paramètres</div>
+    <div class="form-row">
+      <div class="form-group"><label>WEIGHT (1000 KG)</label><input type="number" id="st_wt" value="70" min="35" max="80" step="0.1"></div>
+      <div class="form-group"><label>CG (%MAC)</label><input type="number" id="st_cg" value="23" min="6" max="36" step="0.1"></div>
+      <div class="form-group"><label>FLAPS</label><select id="st_flaps"><option value="1">1</option><option value="5">5</option><option value="10">10</option><option value="15">15</option><option value="25">25</option></select></div>
+    </div>
+    <button class="btn-compute" onclick="computeStabTrim()">▶ CALCULER STAB TRIM</button>
+    <button class="btn-reset" onclick="resetSection('stabtrim')">↺ RESET</button>
+    <div class="result-grid" id="st_result" style="display:none">
+      <div class="result-box rb-c4"><span class="result-label">STAB TRIM</span><div class="result-value" id="st_val">-</div><div class="result-unit">UNITS</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- %N1 -->
+<div class="section" id="n1">
+  <div class="section-title">🔧 Takeoff %N1</div>
+  <div class="card">
+    <div class="card-label">Full Thrust — Packs On</div>
+    <div class="form-row">
+      <div class="form-group"><label>OAT (°C)</label><input type="number" id="n1_oat" value="20" min="-50" max="60"></div>
+      <div class="form-group"><label>PRESS ALT (FT)</label><input type="number" id="n1_alt" value="0" min="-2000" max="10000" step="500"></div>
+      <div class="form-group"><label>PACKS</label><select id="n1_packs"><option value="on">ON</option><option value="off">OFF (+1.0)</option></select></div>
+    </div>
+    <button class="btn-compute" onclick="computeN1Full()">▶ CALCULER %N1 FULL</button>
+    <div class="result-grid" id="n1full_result" style="display:none">
+      <div class="result-box rb-c5"><span class="result-label">%N1</span><div class="result-value" id="n1full_val">-</div><div class="result-unit">%</div></div>
+    </div>
+  </div>
+  <div class="card">
+    <div class="card-label">Assumed Temp · Reduced Thrust (25%)</div>
+    <div class="form-row">
+      <div class="form-group"><label>OAT RÉEL (°C)</label><input type="number" id="at_oat" value="15" min="-50" max="60"></div>
+      <div class="form-group"><label>PRESS ALT (FT)</label><input type="number" id="at_alt" value="0" min="-1000" max="10000" step="1000"></div>
+      <div class="form-group"><label>ASSUMED TEMP (°C)</label><input type="number" id="at_assumed" value="45" min="10" max="75"></div>
+    </div>
+    <button class="btn-compute" onclick="computeAssumedTemp()">▶ CALCULER %N1 DERATED</button>
+    <button class="btn-reset" onclick="resetSection('n1')">↺ RESET</button>
+    <div class="result-grid" id="at_result" style="display:none">
+      <div class="result-box rb-c1"><span class="result-label">MAX ASSUMED TEMP</span><div class="result-value" id="at_max_assumed">-</div><div class="result-unit">°C</div></div>
+      <div class="result-box rb-c5"><span class="result-label">%N1 MAX (T2)</span><div class="result-value" id="at_n1_max">-</div><div class="result-unit">%</div></div>
+      <div class="result-box rb-c4"><span class="result-label">AJUST. ΔN1</span><div class="result-value" id="at_adj">-</div><div class="result-unit">%</div></div>
+      <div class="result-box rb-c6"><span class="result-label">%N1 FINAL</span><div class="result-value" id="at_n1_final">-</div><div class="result-unit">%</div></div>
+    </div>
+    <div class="warn-box" id="at_warn"></div>
+  </div>
+</div>
+
+<!-- ANTI-SKID -->
+<div class="section" id="antiskid">
+  <div class="section-title">🛑 Anti-Skid Inoperative</div>
+  <div class="card">
+    <div class="info-box info-red">⚠ Anti-skid INOP · PISTE SÈCHE uniquement<br>Pénalité poids : -8100 kg (B737-800 vs -7050 kg sur -600)</div>
+    <div class="card-label" style="margin-top:12px;">Paramètres</div>
+    <div class="form-row">
+      <div class="form-group"><label>FIELD LENGTH (M)</label><input type="number" id="as_field" value="2500" min="2000" max="4000" step="50"></div>
+      <div class="form-group"><label>POIDS LIMITÉ NORMAL (KG)</label><input type="number" id="as_wt" value="75000" min="40000" max="90000" step="100"></div>
+      <div class="form-group"><label>V1 ASSOCIÉ (KIAS)</label><input type="number" id="as_v1" value="140" min="80" max="170"></div>
+    </div>
+    <button class="btn-compute" onclick="computeAntiSkid()">▶ CALCULER PÉNALITÉS</button>
+    <button class="btn-reset" onclick="resetSection('antiskid')">↺ RESET</button>
+    <div id="as_result" style="display:none">
+      <div class="result-grid">
+        <div class="result-box rb-c6"><span class="result-label">POIDS MAX INOP</span><div class="result-value" id="as_wt_result">-</div><div class="result-unit">KG</div></div>
+        <div class="result-box rb-c6"><span class="result-label">V1 AJUSTÉ</span><div class="result-value" id="as_v1_result">-</div><div class="result-unit">KIAS</div></div>
+      </div>
+      <div class="info-box" id="as_detail" style="margin-top:8px;"></div>
+    </div>
+  </div>
+</div>
+
+<!-- VREF -->
+<div class="section" id="vref">
+  <div class="section-title">🛬 VREF &amp; Flap Maneuver Speeds</div>
+  <div class="card">
+    <div class="card-label">Paramètres approche</div>
+    <div class="form-row">
+      <div class="form-group"><label>LANDING WEIGHT (1000 KG)</label><input type="number" id="vref_wt" value="65" min="40" max="85" step="0.1"></div>
+      <div class="form-group"><label>LANDING FLAPS</label><select id="vref_flaps"><option value="40">40</option><option value="30">30</option><option value="15">15</option></select></div>
+    </div>
+    <button class="btn-compute" onclick="computeVref()">▶ CALCULER VREF &amp; VITESSES</button>
+    <button class="btn-reset" onclick="resetSection('vref')">↺ RESET</button>
+    <div class="result-grid" id="vref_result" style="display:none">
+      <div class="result-box rb-c7"><span class="result-label">VREF</span><div class="result-value" id="vref_val">-</div><div class="result-unit">KIAS</div></div>
+      <div class="result-box rb-c2"><span class="result-label">VAPP (VREF+5)</span><div class="result-value" id="vapp_val">-</div><div class="result-unit">KIAS</div></div>
+    </div>
+    <div id="flap_speeds_result" style="display:none;margin-top:12px;">
+      <div class="card-label">FLAP MANEUVER SPEEDS</div>
+      <div class="result-grid" id="flap_grid"></div>
+    </div>
+  </div>
+</div>
+
+<!-- APU -->
+<div class="section" id="apu">
+  <div class="section-title">⚡ APU Operation During Flight</div>
+  <div class="card">
+    <div class="card-label">Altitude limits APU</div>
+    <table class="data-table">
+      <thead><tr><th>UTILISATION APU</th><th>ALTITUDE MAX (FT)</th></tr></thead>
+      <tbody>
+        <tr><td>Démarrage / Électrique seul</td><td style="color:var(--c2);font-weight:bold;">41 000</td></tr>
+        <tr><td>Pneumatique (bleed) seul</td><td style="color:var(--c4);font-weight:bold;">17 000</td></tr>
+        <tr><td>Bleed + Électrique simultanés</td><td style="color:var(--c6);font-weight:bold;">10 000</td></tr>
+      </tbody>
+    </table>
+    <div class="card-label" style="margin-top:14px;">APU Fuel Flow en vol (KG/HR)</div>
+    <table class="data-table">
+      <thead><tr><th>PRESS ALT (1000 FT)</th><th>FUEL FLOW (KG/HR)</th></tr></thead>
+      <tbody>
+        <tr><td>39</td><td style="color:var(--c7);">45</td></tr>
+        <tr><td>35</td><td style="color:var(--c7);">45</td></tr>
+        <tr><td>31</td><td style="color:var(--c7);">50</td></tr>
+        <tr><td>25</td><td style="color:var(--c2);">60</td></tr>
+        <tr><td>20</td><td style="color:var(--c2);">65</td></tr>
+        <tr><td>15</td><td style="color:var(--c4);">75</td></tr>
+        <tr><td>10</td><td style="color:var(--c4);">85</td></tr>
+        <tr><td>5</td><td style="color:var(--c6);">95</td></tr>
+      </tbody>
+    </table>
+    <div class="card-label" style="margin-top:14px;">Calculateur APU</div>
+    <div class="form-row">
+      <div class="form-group"><label>PRESS ALT (1000 FT)</label><input type="number" id="apu_alt" value="25" min="5" max="39" step="1"></div>
+      <div class="form-group"><label>TYPE UTILISATION</label><select id="apu_use"><option value="elec">Électrique seul</option><option value="bleed">Bleed seul</option><option value="both">Bleed + Électrique</option></select></div>
+      <div class="form-group"><label>DURÉE (MIN)</label><input type="number" id="apu_dur" value="30" min="1" max="300"></div>
+    </div>
+    <button class="btn-compute" onclick="computeAPU()">▶ CALCULER APU</button>
+    <button class="btn-reset" onclick="resetSection('apu')">↺ RESET</button>
+    <div id="apu_result" style="display:none;margin-top:10px;">
+      <div class="result-grid">
+        <div class="result-box" id="apu_status_box"><span class="result-label">STATUT</span><div class="result-value" id="apu_status">-</div></div>
+        <div class="result-box rb-c8"><span class="result-label">FUEL FLOW</span><div class="result-value" id="apu_ff">-</div><div class="result-unit">KG/HR</div></div>
+        <div class="result-box rb-c4"><span class="result-label">CONSO TOTALE</span><div class="result-value" id="apu_total">-</div><div class="result-unit">KG</div></div>
+      </div>
+      <div class="warn-box" id="apu_warn"></div>
+    </div>
+  </div>
+</div>
+
+<!-- ENGINE INOP -->
+<div class="section" id="einop">
+  <div class="section-title">⚠️ Engine Inop · Go-Around Gradient</div>
+  <div class="card">
+    <div class="info-box" style="border-color:var(--c9);color:var(--c9);background:#1a0800;">Flaps 15 · Gear Up · Packs On · Anti-ice Off</div>
+    <div class="card-label" style="margin-top:12px;">Paramètres</div>
+    <div class="form-row">
+      <div class="form-group"><label>OAT (°C)</label><input type="number" id="ei_oat" value="20" min="2" max="54" step="2"></div>
+      <div class="form-group"><label>PRESS ALT (FT)</label><input type="number" id="ei_alt" value="0" min="0" max="10000" step="500"></div>
+      <div class="form-group"><label>WEIGHT (1000 KG)</label><input type="number" id="ei_wt" value="65" min="50" max="80" step="0.1"></div>
+    </div>
+    <div class="form-row">
+      <div class="form-group"><label>SPEED</label><select id="ei_spd">
+        <option value="0">VREF40</option><option value="1">VREF40+5</option><option value="2">VREF40+10</option>
+        <option value="3">VREF40+15</option><option value="4">VREF40+20</option><option value="5">VREF40+25</option><option value="6">VREF40+30</option>
+      </select></div>
+      <div class="form-group"><label>PACKS</label><select id="ei_packs"><option value="on">ON</option><option value="off">OFF (+0.4%)</option></select></div>
+      <div class="form-group"><label>ENGINE ANTI-ICE</label><select id="ei_eai"><option value="off">OFF</option><option value="on">ON (-0.1%)</option></select></div>
+    </div>
+    <div class="form-row">
+      <div class="form-group"><label>ENGINE+WING ANTI-ICE</label><select id="ei_wai"><option value="off">OFF</option><option value="on">ON (-0.3%)</option></select></div>
+      <div class="form-group"><label>ICING COND &lt;10°C</label><select id="ei_ice"><option value="no">NON</option><option value="yes">OUI (-1.0%)</option></select></div>
+    </div>
+    <button class="btn-compute" onclick="computeEngineInop()">▶ CALCULER GRADIENT</button>
+    <button class="btn-reset" onclick="resetSection('einop')">↺ RESET</button>
+    <div class="result-grid" id="ei_result" style="display:none">
+      <div class="result-box rb-c9"><span class="result-label">GRADIENT REF</span><div class="result-value" id="ei_ref">-</div><div class="result-unit">%</div></div>
+      <div class="result-box rb-c4"><span class="result-label">ADJ POIDS</span><div class="result-value" id="ei_wadj">-</div><div class="result-unit">%</div></div>
+      <div class="result-box rb-c1"><span class="result-label">ADJ VITESSE</span><div class="result-value" id="ei_sadj">-</div><div class="result-unit">%</div></div>
+      <div class="result-box rb-c2"><span class="result-label">GRADIENT FINAL</span><div class="result-value" id="ei_final">-</div><div class="result-unit">%</div></div>
+    </div>
+    <div class="warn-box" id="ei_warn"></div>
+    <div id="ei_detail" class="info-box" style="display:none;margin-top:8px;"></div>
+  </div>
+</div>
+
+<!-- VMBE -->
+<div class="section" id="vmbe">
+  <div class="section-title">🔥 VMBE · Brake Energy Limits</div>
+  <div class="card">
+    <div class="card-label">Maximum Brake Energy Speed</div>
+    <div class="form-row">
+      <div class="form-group"><label>OAT (°C)</label><input type="number" id="vmbe_oat" value="20" min="-10" max="54" step="2"></div>
+      <div class="form-group"><label>PRESS ALT (FT)</label><input type="number" id="vmbe_alt" value="0" min="-2000" max="10000" step="500"></div>
+      <div class="form-group"><label>BRAKE RELEASE WT (1000 KG)</label><input type="number" id="vmbe_wt" value="70" min="42" max="86" step="0.1"></div>
+    </div>
+    <div class="form-row">
+      <div class="form-group"><label>SLOPE (%)</label><input type="number" id="vmbe_slope" value="0" min="-2" max="2" step="0.5"></div>
+      <div class="form-group"><label>WIND (KTS) neg=face</label><input type="number" id="vmbe_wind" value="0" min="-15" max="40"></div>
+    </div>
+    <button class="btn-compute" onclick="computeVMBE()">▶ CALCULER VMBE</button>
+    <button class="btn-reset" onclick="resetSection('vmbe')">↺ RESET</button>
+    <div class="result-grid" id="vmbe_result" style="display:none">
+      <div class="result-box rb-c10"><span class="result-label">VMBE REF</span><div class="result-value" id="vmbe_ref">-</div><div class="result-unit">KIAS</div></div>
+      <div class="result-box rb-c2"><span class="result-label">VMBE AJUSTÉ</span><div class="result-value" id="vmbe_adj">-</div><div class="result-unit">KIAS</div></div>
+    </div>
+    <div class="warn-box" id="vmbe_warn"></div>
+    <div class="info-box" style="margin-top:8px;font-size:10px;">
+      +1 kt par 1% slope montée · -4 kts par 1% descente<br>
+      +3 kts par 10 kts vent de face · -19 kts par 10 kts vent arrière<br>
+      Si V1 > VMBE → réduire WT de 700 kg par kt V1 dépasse VMBE
+    </div>
+  </div>
+</div>
+
+<!-- QUICK TURNAROUND -->
+<div class="section" id="qturnaround">
+  <div class="section-title">⏱️ Quick Turnaround Limit Weight</div>
+  <div class="card">
+    <div class="card-label">Flaps 40 · Category N Carbon Brakes</div>
+    <div class="form-row">
+      <div class="form-group"><label>OAT (°C)</label><input type="number" id="qt_oat" value="20" min="-54" max="54" step="1"></div>
+      <div class="form-group"><label>PRESS ALT (FT)</label><input type="number" id="qt_alt" value="0" min="0" max="10000" step="500"></div>
+    </div>
+    <div class="form-row">
+      <div class="form-group"><label>SLOPE (%)</label><input type="number" id="qt_slope" value="0" min="-2" max="2" step="0.5"></div>
+      <div class="form-group"><label>WIND (KTS) neg=face</label><input type="number" id="qt_wind" value="0" min="-15" max="40"></div>
+    </div>
+    <button class="btn-compute" onclick="computeQTurn()">▶ CALCULER LIMIT WEIGHT</button>
+    <button class="btn-reset" onclick="resetSection('qturnaround')">↺ RESET</button>
+    <div class="result-grid" id="qt_result" style="display:none">
+      <div class="result-box rb-c11"><span class="result-label">LIMIT WEIGHT</span><div class="result-value" id="qt_wt">-</div><div class="result-unit">1000 KG</div></div>
+    </div>
+    <div class="warn-box" id="qt_warn"></div>
+    <div class="info-box" style="margin-top:8px;font-size:10px;">
+      Carbon: +600 kg/1% slope montée · -1150 kg/1% descente<br>
+      +1550 kg/10 kts face · -8150 kg/10 kts arrière<br>
+      Si dépassement → attendre 48 min minimum
+    </div>
+  </div>
+</div>
+
+<!-- ALTERNATE MODE EEC -->
+<div class="section" id="alteec">
+  <div class="section-title">⚙️ Alternate Mode EEC</div>
+  <div class="card">
+    <div class="card-label">Limit Weight · Normal Mode Performance</div>
+    <div class="form-row">
+      <div class="form-group"><label>PERF LIMIT WEIGHT (1000 KG)</label><input type="number" id="eec_wt" value="66" min="46" max="86" step="1"></div>
+      <div class="form-group"><label>TYPE LIMITE</label><select id="eec_type">
+        <option value="field">FIELD</option><option value="climb">CLIMB</option>
+        <option value="obstacle">OBSTACLE</option><option value="brake">BRAKE</option>
+      </select></div>
+    </div>
+    <button class="btn-compute" onclick="computeAltEEC()">▶ CALCULER ALT EEC WT</button>
+    <div class="card-label" style="margin-top:14px;">Takeoff Speed Adjustment (Alt Mode EEC)</div>
+    <table class="data-table">
+      <thead><tr><th>SPEED</th><th>ADJUSTMENT (KTS)</th></tr></thead>
+      <tbody>
+        <tr><td>DRY V1</td><td style="color:var(--c2);font-weight:bold;">+1</td></tr>
+        <tr><td>WET V1</td><td style="color:var(--c3);font-weight:bold;">+2</td></tr>
+        <tr><td>VR</td><td style="color:var(--c4);font-weight:bold;">+1</td></tr>
+        <tr><td>V2</td><td style="color:var(--dim);">0</td></tr>
+      </tbody>
+    </table>
+    <button class="btn-reset" onclick="resetSection('alteec')">↺ RESET</button>
+    <div class="result-grid" id="eec_result" style="display:none">
+      <div class="result-box rb-c12"><span class="result-label">ALT MODE WT</span><div class="result-value" id="eec_wt_result">-</div><div class="result-unit">1000 KG</div></div>
+      <div class="result-box rb-c4"><span class="result-label">DELTA WT</span><div class="result-value" id="eec_delta">-</div><div class="result-unit">1000 KG</div></div>
+    </div>
+  </div>
+</div>
+
+</main>
+</div><!-- end appScreen -->
+
+<script>
+// ─── UTILS ───────────────────────────────────────────
+function lerp(x,x0,x1,y0,y1){if(x1===x0)return y0;return y0+(y1-y0)*((x-x0)/(x1-x0));}
+function clamp(v,a,b){return Math.max(a,Math.min(b,v));}
+function interp1D(xs,ys,x){
+  x=clamp(x,Math.min(...xs),Math.max(...xs));
+  for(let i=0;i<xs.length-1;i++){
+    const a=Math.min(xs[i],xs[i+1]),b=Math.max(xs[i],xs[i+1]);
+    if(x>=a&&x<=b)return lerp(x,xs[i],xs[i+1],ys[i],ys[i+1]);
+  }return ys[ys.length-1];
+}
+function interp2D(rk,ck,tbl,rv,cv){
+  rv=clamp(rv,Math.min(...rk),Math.max(...rk));
+  cv=clamp(cv,Math.min(...ck),Math.max(...ck));
+  let ri0=0,ri1=1;
+  for(let i=0;i<rk.length-1;i++){const a=Math.min(rk[i],rk[i+1]),b=Math.max(rk[i],rk[i+1]);if(rv>=a&&rv<=b){ri0=i;ri1=i+1;break;}}
+  let ci0=0,ci1=1;
+  for(let i=0;i<ck.length-1;i++){const a=Math.min(ck[i],ck[i+1]),b=Math.max(ck[i],ck[i+1]);if(cv>=a&&cv<=b){ci0=i;ci1=i+1;break;}}
+  const gv=(r,c)=>{let v=tbl[r][c];if(v===null||v===undefined){for(let k=c-1;k>=0;k--)if(tbl[r][k]!=null)return tbl[r][k];return 0;}return v;};
+  const top=lerp(cv,ck[ci0],ck[ci1],gv(ri0,ci0),gv(ri0,ci1));
+  const bot=lerp(cv,ck[ci0],ck[ci1],gv(ri1,ci0),gv(ri1,ci1));
+  return lerp(rv,rk[ri0],rk[ri1],top,bot);
+}
+function showTab(id,btn){
+  document.querySelectorAll('.section').forEach(s=>s.classList.remove('active'));
+  document.querySelectorAll('.tab-btn').forEach(b=>b.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  btn.classList.add('active');
+}
+function openApp(reg,sn,tab){
+  document.getElementById('currentReg').textContent=reg;
+  document.getElementById('homeScreen').style.display='none';
+  document.getElementById('appScreen').style.display='flex';
+  document.getElementById('appScreen').style.flexDirection='column';
+}
+function goHome(){
+  document.getElementById('homeScreen').style.display='flex';
+  document.getElementById('homeScreen').style.flexDirection='column';
+  document.getElementById('appScreen').style.display='none';
+}
+
+// ─── RESET ───────────────────────────────────────────
+const RESET_CFG={
+  oxygen:{results:['o2_result'],inputs:{o2_temp:'20'},selects:{o2_crew:'2',o2_cyl:'76'}},
+  tospd_dry:{results:['dry_result','dry_warn'],inputs:{dry_wt:'70',dry_oat:'20',dry_alt:'0',dry_slope:'0',dry_wind:'0'},selects:{dry_flaps:'1'}},
+  tospd_wet:{results:['wet_result','wet_warn'],inputs:{wet_wt:'70',wet_oat:'20',wet_alt:'0',wet_slope:'0',wet_wind:'0'},selects:{wet_flaps:'1'}},
+  stabtrim:{results:['st_result'],inputs:{st_wt:'70',st_cg:'23'},selects:{st_flaps:'1'}},
+  n1:{results:['n1full_result','at_result','at_warn'],inputs:{n1_oat:'20',n1_alt:'0',at_oat:'15',at_alt:'0',at_assumed:'45'},selects:{n1_packs:'on'}},
+  antiskid:{results:['as_result'],inputs:{as_field:'2500',as_wt:'75000',as_v1:'140'},selects:{}},
+  vref:{results:['vref_result','flap_speeds_result'],inputs:{vref_wt:'65'},selects:{vref_flaps:'40'}},
+  apu:{results:['apu_result'],inputs:{apu_alt:'25',apu_dur:'30'},selects:{apu_use:'elec'}},
+  einop:{results:['ei_result','ei_warn','ei_detail'],inputs:{ei_oat:'20',ei_alt:'0',ei_wt:'65'},selects:{ei_spd:'0',ei_packs:'on',ei_eai:'off',ei_wai:'off',ei_ice:'no'}},
+  vmbe:{results:['vmbe_result','vmbe_warn'],inputs:{vmbe_oat:'20',vmbe_alt:'0',vmbe_wt:'70',vmbe_slope:'0',vmbe_wind:'0'},selects:{}},
+  qturnaround:{results:['qt_result','qt_warn'],inputs:{qt_oat:'20',qt_alt:'0',qt_slope:'0',qt_wind:'0'},selects:{}},
+  alteec:{results:['eec_result'],inputs:{eec_wt:'66'},selects:{eec_type:'field'}},
+};
+function resetSection(id){
+  const c=RESET_CFG[id];if(!c)return;
+  c.results.forEach(r=>{const el=document.getElementById(r);if(el){el.style.display='none';el.classList&&el.classList.remove('show');}});
+  Object.entries(c.inputs).forEach(([k,v])=>{const el=document.getElementById(k);if(el)el.value=v;});
+  Object.entries(c.selects).forEach(([k,v])=>{const el=document.getElementById(k);if(el)el.value=v;});
+  if(id==='vref'){const fp=document.getElementById('flap_speeds_result');if(fp)fp.style.display='none';}
+  if(id==='einop'){const d=document.getElementById('ei_detail');if(d)d.style.display='none';}
+}
+
+// ─── OXYGEN (same tables as 600) ─────────────────────
+const O2T=[50,45,40,35,30,25,20,15,10,5,0,-5,-10];
+const O2_76={2:[735,725,715,700,690,680,670,655,645,635,620,610,600],3:[1055,1040,1020,1005,990,975,960,940,925,910,890,875,860],4:[1360,1340,1320,1300,1280,1255,1240,1215,1195,1175,1150,1130,1110]};
+const O2_114={2:[530,520,510,505,495,485,480,470,460,455,445,440,430],3:[735,725,715,700,690,680,670,655,645,635,620,610,600],4:[945,930,915,900,885,870,860,840,830,815,800,785,770]};
+function computeOxygen(){
+  const t=+document.getElementById('o2_temp').value;
+  const c=document.getElementById('o2_crew').value;
+  const cyl=document.getElementById('o2_cyl').value;
+  const d=cyl==='76'?O2_76[c]:O2_114[c];
+  document.getElementById('o2_psi').textContent=Math.round(interp1D([...O2T].reverse(),[...d].reverse(),t));
+  document.getElementById('o2_result').style.display='grid';
+}
+
+// ─── TO SPEEDS DRY B737-800 ──────────────────────────
+const DW=[90,80,70,60,50,40];
+const DB={
+  1:{V1:[166,156,145,133,120,105],VR:[169,159,147,135,120,105],V2:[174,166,157,147,136,124]},
+  5:{V1:[159,149,139,128,114,100],VR:[162,152,141,129,115,101],V2:[167,159,151,142,131,120]},
+  10:{V1:[157,147,137,125,112,98],VR:[158,149,138,126,113,98],V2:[163,156,148,139,128,117]},
+  15:{V1:[153,144,134,122,110,96],VR:[154,145,135,123,110,96],V2:[160,152,145,136,126,115]},
+  25:{V1:[null,141,131,120,108,95],VR:[null,143,133,121,108,95],V2:[null,150,142,134,124,113]}
+};
+// Temp adj dry (OAT rows, alt cols in 1000ft)
+const DA_OATS=[70,60,50,40,30,20,-60];
+const DA_ALTS=[-2,0,2,4,6,8,10];
+const DA_V1=[[7,8,null,null,null,null,null],[5,5,7,10,null,null,null],[2,3,4,6,8,10,10],[1,1,2,4,5,7,8],[0,0,1,2,3,5,6],[0,0,1,2,3,4,6],[0,0,1,2,3,4,5]];
+const DA_VR=[[5,5,null,null,null,null,null],[3,4,6,7,null,null,null],[2,3,4,6,7,null,null],[1,1,2,4,5,6,7],[0,0,1,2,4,5,6],[0,0,1,2,3,4,6],[0,0,1,1,2,3,4]];
+const DA_V2=[[-3,-3,null,null,null,null,null],[-2,-3,-4,-5,null,null,null],[-2,-2,-3,-4,-4,-5,-6],[-1,-1,-2,-2,-3,-4,-5],[0,0,-1,-2,-2,-3,-4],[0,0,-1,-1,-2,-3,-4],[0,0,-1,-1,-2,-3,-3]];
+const DS_COLS=[-2,-1,0,1,2];
+const DS_V1=[[-4,-2,0,2,2],[-3,-1,0,1,2],[-2,-1,0,2,4],[-1,-1,0,1,1],[-1,0,0,0,0],[0,0,0,0,0]];
+const DWN_COLS=[-15,-10,-5,0,10,20,30,40];
+const DW_V1_8=[[-2,-1,-1,0,0,0,1,1],[-2,-1,-1,0,0,1,1,2],[-2,-1,-1,0,0,1,1,2],[-2,-1,-1,0,0,1,1,1],[-2,-1,0,0,0,1,1,2],[-2,-1,0,0,0,0,0,0]];
+const V1MCG_OATS=[70,60,50,40,30,20,-60];
+const V1MCG_ALTS=[-2000,0,2000,4000,6000,8000,10000];
+const V1MCG_D=[[97,94,null,null,null,null,null],[97,94,92,91,null,null,null],[99,97,93,91,89,86,83],[103,101,98,94,90,86,83],[106,105,101,97,94,89,85],[106,106,102,99,95,91,87],[108,107,104,100,97,93,89]];
+
+function computeToSpeedsDry(){
+  const wt=+document.getElementById('dry_wt').value;
+  const fl=+document.getElementById('dry_flaps').value;
+  const oat=+document.getElementById('dry_oat').value;
+  const altKft=+document.getElementById('dry_alt').value;
+  const slope=clamp(+document.getElementById('dry_slope').value,-2,2);
+  const wind=clamp(+document.getElementById('dry_wind').value,-15,40);
+  const fd=DB[fl];
+  const bV1=interp1D(DW,fd.V1.map(v=>v??0),wt);
+  const bVR=interp1D(DW,fd.VR.map(v=>v??0),wt);
+  const bV2=interp1D(DW,fd.V2.map(v=>v??0),wt);
+  const aV1=interp2D(DA_OATS,DA_ALTS,DA_V1,oat,altKft);
+  const aVR=interp2D(DA_OATS,DA_ALTS,DA_VR,oat,altKft);
+  const aV2=interp2D(DA_OATS,DA_ALTS,DA_V2,oat,altKft);
+  const sAdj=interp2D(DW,DS_COLS,DS_V1,wt,slope);
+  const wAdj=interp2D(DW,DWN_COLS,DW_V1_8,wt,wind);
+  let V1=Math.round(bV1+aV1+sAdj+wAdj);
+  let VR=Math.round(bVR+aVR);
+  let V2=Math.round(bV2+aV2);
+  const V1MCG=Math.round(interp2D(V1MCG_OATS,V1MCG_ALTS,V1MCG_D,oat,altKft*1000));
+  let warn='';
+  if(V1>VR){V1=VR;warn+='⚠ V1 limité à VR\n';}
+  if(V1<V1MCG){warn+=`⚠ V1 (${V1}) < V1(MCG) (${V1MCG}) → utiliser V1(MCG)`;V1=V1MCG;}
+  document.getElementById('dry_v1').textContent=V1;
+  document.getElementById('dry_vr').textContent=VR;
+  document.getElementById('dry_v2').textContent=V2;
+  document.getElementById('dry_v1mcg').textContent=V1MCG;
+  document.getElementById('dry_result').style.display='grid';
+  const we=document.getElementById('dry_warn');
+  if(warn){we.textContent=warn;we.classList.add('show');}else{we.classList.remove('show');}
+}
+
+// ─── TO SPEEDS WET B737-800 ──────────────────────────
+const WB={
+  1:{V1:[160,149,137,124,109,93],VR:[169,159,147,135,120,105],V2:[174,166,157,147,136,124]},
+  5:{V1:[153,142,131,118,104,89],VR:[162,152,141,129,115,101],V2:[167,159,151,142,131,120]},
+  10:{V1:[151,140,128,116,102,88],VR:[158,149,138,126,113,98],V2:[163,156,148,139,128,117]},
+  15:{V1:[148,136,125,113,100,86],VR:[154,145,135,123,110,96],V2:[160,152,145,136,126,115]},
+  25:{V1:[null,134,123,111,98,84],VR:[null,143,133,121,108,95],V2:[null,150,142,134,124,113]}
+};
+const WA_V1=[[10,13,null,null,null,null,null],[7,8,11,14,null,null,null],[3,4,6,8,11,15,15],[1,2,3,5,6,9,11],[0,0,1,3,4,6,9],[0,0,1,3,4,5,7],[0,0,1,3,4,6,7]];
+const WA_VR=[[5,5,null,null,null,null,null],[3,4,6,8,null,null,null],[2,3,4,5,6,null,null],[1,1,2,4,5,6,7],[0,0,1,2,4,5,6],[0,0,1,2,3,4,6],[0,0,1,1,2,3,4]];
+const WA_V2=[[null,null,null,null,null,null,null],[-2,-3,-4,-5,null,null,null],[-2,-2,-3,-4,-4,-5,-6],[-1,-1,-2,-2,-3,-4,-5],[0,0,-1,-2,-2,-3,-4],[0,0,-1,-1,-2,-3,-4],[0,0,-1,-1,-2,-3,-3]];
+const WS_V1=[[-5,-2,0,3,6],[-4,-2,0,2,5],[-3,-2,0,2,4],[-3,-1,0,1,3],[-2,-1,0,1,2],[-2,-1,0,1,2]];
+const WW_V1=[[-3,-2,-1,0,1,2,2,3],[-4,-2,-1,0,1,1,2,3],[-4,-2,-1,0,1,1,2,3],[-4,-3,-1,0,1,2,2,3],[-5,-3,-2,0,1,2,3,4],[-6,-4,-2,0,1,2,3,5]];
+
+function computeToSpeedsWet(){
+  const wt=+document.getElementById('wet_wt').value;
+  const fl=+document.getElementById('wet_flaps').value;
+  const oat=+document.getElementById('wet_oat').value;
+  const altKft=+document.getElementById('wet_alt').value;
+  const slope=clamp(+document.getElementById('wet_slope').value,-2,2);
+  const wind=clamp(+document.getElementById('wet_wind').value,-15,40);
+  const fd=WB[fl];
+  const bV1=interp1D(DW,fd.V1.map(v=>v??0),wt);
+  const bVR=interp1D(DW,fd.VR.map(v=>v??0),wt);
+  const bV2=interp1D(DW,fd.V2.map(v=>v??0),wt);
+  const aV1=interp2D(DA_OATS,DA_ALTS,WA_V1,oat,altKft);
+  const aVR=interp2D(DA_OATS,DA_ALTS,WA_VR,oat,altKft);
+  const aV2=interp2D(DA_OATS,DA_ALTS,WA_V2,oat,altKft);
+  const sAdj=interp2D(DW,DS_COLS,WS_V1,wt,slope);
+  const wAdj=interp2D(DW,DWN_COLS,WW_V1,wt,wind);
+  let V1=Math.round(bV1+aV1+sAdj+wAdj);
+  let VR=Math.round(bVR+aVR);
+  let V2=Math.round(bV2+aV2);
+  const V1MCG=Math.round(interp2D(V1MCG_OATS,V1MCG_ALTS,V1MCG_D,oat,altKft*1000));
+  let warn='';
+  if(V1>VR){V1=VR;warn+='⚠ V1 limité à VR\n';}
+  if(V1<V1MCG){warn+=`⚠ V1 (${V1}) < V1(MCG) (${V1MCG})`;V1=V1MCG;}
+  document.getElementById('wet_v1').textContent=V1;
+  document.getElementById('wet_vr').textContent=VR;
+  document.getElementById('wet_v2').textContent=V2;
+  document.getElementById('wet_v1mcg').textContent=V1MCG;
+  document.getElementById('wet_result').style.display='grid';
+  const we=document.getElementById('wet_warn');
+  if(warn){we.textContent=warn;we.classList.add('show');}else{we.classList.remove('show');}
+}
+
+// ─── STAB TRIM B737-800 ──────────────────────────────
+const ST_W=[80,70,60,50,40,35];
+const ST_CGA=[6,9,11,16,23,26,30,32,33,36];
+const ST_A=[[8.5,8,7.5,6.75,5.5,5,4.25,4,3.75,3.25],[7.75,7.25,7,6.25,5,4.5,4,3.5,3.5,3],[7,6.5,6.25,5.5,4.5,4,3.5,3.25,3,2.75],[6.25,5.75,5.5,5,4,3.5,3,2.75,2.75,2.75],[5.75,5.5,5.25,4.5,3.75,3.25,2.75,2.75,2.75,2.75],[5.75,5.5,5.25,4.5,3.75,3.25,2.75,2.75,2.75,2.75]];
+const ST_B=[[8.5,8.5,7.75,6,4.5,4,3.25,3,2.75,2.75],[8.5,7.75,7,5.25,4,3.5,2.75,2.75,2.75,2.75],[7.75,6.75,6.25,4.75,3.5,3,2.75,2.75,2.75,2.75],[6.25,5.5,5,4,3,2.75,2.75,2.75,2.75,2.75],[5,4.75,4.5,3.75,2.75,2.75,2.75,2.75,2.75,2.75],[5,4.75,4.5,3.75,2.75,2.75,2.75,2.75,2.75,2.75]];
+function computeStabTrim(){
+  const wt=+document.getElementById('st_wt').value;
+  const cg=+document.getElementById('st_cg').value;
+  const fl=+document.getElementById('st_flaps').value;
+  let cols,data;
+  if(fl==1||fl==5){cols=ST_CGA;data=ST_A;}else{cols=ST_CGA;data=ST_B;}
+  const val=interp2D(ST_W,cols,data,wt,cg);
+  const r=Math.round(val*4)/4;
+  const w=Math.floor(r);const f=Math.round((r-w)*4);
+  const fracs=['','¼','½','¾'];
+  document.getElementById('st_val').textContent=w+(f>0?' '+fracs[f]:'');
+  document.getElementById('st_result').style.display='grid';
+}
+
+// ─── %N1 B737-800 ────────────────────────────────────
+const N1_OATS=[60,55,50,45,40,35,30,25,20,15,10,5,0,-5,-10,-15,-20,-25,-30,-35,-40,-45,-50];
+const N1_ALTS=[-2000,-1000,0,1000,2000,3000,4000,5000,6000,7000,8000,9000,10000];
+const N1_TBL=[
+  [95.7,96.2,96.7,96.9,96.7,97.0,97.2,97.3,96.9,96.3,96.0,95.9,95.9],
+  [96.8,97.2,97.4,97.6,97.5,97.7,98.0,98.1,97.8,97.2,96.7,96.0,95.3],
+  [97.6,98.2,98.7,98.6,98.3,98.5,98.7,98.7,98.2,97.6,96.0,97.0,96.3],
+  [98.3,98.9,99.4,99.6,99.6,99.6,99.6,99.8,99.5,99.0,98.5,97.9,97.3],
+  [99.0,99.7,100.2,100.4,100.3,100.4,100.5,100.5,100.3,99.9,99.4,98.8,98.2],
+  [99.7,100.5,101.2,101.4,101.4,101.0,101.5,101.5,101.5,100.7,100.2,99.7,99.1],
+  [99.3,100.8,102.6,102.3,102.3,102.2,102.3,102.4,102.1,101.8,101.4,100.6,100.0],
+  [98.5,100.1,101.9,102.2,102.5,102.6,102.6,102.6,102.5,102.5,102.4,101.4,100.9],
+  [97.8,99.3,101.2,101.5,101.8,102.0,102.3,102.6,102.6,102.5,102.4,101.8,101.0],
+  [97.0,98.5,100.5,100.8,101.1,101.3,101.6,101.8,102.1,102.4,102.5,102.0,101.3],
+  [96.2,97.8,99.7,100.1,100.3,100.6,100.8,101.1,101.4,101.6,101.9,101.8,101.7],
+  [95.4,97.0,99.0,99.3,99.6,99.8,100.1,100.3,100.6,100.9,101.2,101.0,100.9],
+  [94.6,96.2,98.2,98.6,98.8,99.1,99.3,99.6,99.8,100.1,100.4,100.3,100.1],
+  [93.8,95.4,97.5,97.8,98.1,98.3,98.6,98.8,99.1,99.4,99.6,99.5,99.4],
+  [93.0,94.6,96.7,97.0,97.3,97.5,97.8,98.0,98.3,98.6,98.8,98.7,98.6],
+  [92.2,93.8,95.9,96.3,96.5,96.8,97.0,97.5,97.8,97.8,98.1,97.9,97.8],
+  [91.4,93.0,95.2,95.5,95.7,96.0,96.2,96.5,96.7,97.0,97.3,97.1,97.0],
+  [90.5,92.2,94.4,94.7,94.9,95.2,95.4,95.7,95.9,96.2,96.5,96.3,96.2],
+  [89.7,91.3,93.6,93.9,94.1,94.4,94.6,94.9,95.1,95.4,95.6,95.5,95.4],
+  [88.8,90.5,92.8,93.1,93.3,93.6,93.8,94.0,94.3,94.6,94.8,94.7,94.6],
+  [88.0,89.6,91.9,92.3,92.5,92.7,93.0,93.2,93.5,93.7,94.0,93.9,93.7],
+  [87.1,88.8,91.1,91.4,91.7,91.9,92.1,92.4,92.6,92.9,93.1,93.0,92.9],
+  [86.2,87.9,90.3,90.6,90.8,91.1,91.3,91.5,91.8,92.0,92.3,92.2,92.0]
+];
+const PACKS_OFF_ADJ=[0.7,0.8,0.8,0.9,0.9,0.9,1.0,1.0,1.0,1.0,1.0,1.0,1.0];
+function computeN1Full(){
+  const oat=+document.getElementById('n1_oat').value;
+  const alt=+document.getElementById('n1_alt').value;
+  const packs=document.getElementById('n1_packs').value;
+  let n1=interp2D(N1_OATS,N1_ALTS,N1_TBL,oat,alt);
+  if(packs==='off')n1+=interp1D(N1_ALTS,PACKS_OFF_ADJ,alt);
+  document.getElementById('n1full_val').textContent=n1.toFixed(1);
+  document.getElementById('n1full_result').style.display='grid';
+}
+
+// Assumed temp tables B737-800
+const AT1_OATS=[55,50,45,40,35,30,25,20,15,10];
+const AT1_ALTS=[-1000,0,1000,2000,3000,4000,5000,6000,7000,8000,9000,10000];
+const AT1_TBL=[[73,71,69,67,null,null,null,null,null,null,null,null],[73,71,69,67,65,63,null,null,null,null,null,null],[73,71,69,67,65,63,61,59,57,null,null,null],[73,71,69,67,65,63,61,59,57,55,null,null],[70,69,69,67,65,63,61,59,57,55,53,null],[67,65,66,65,65,63,61,59,57,55,53,51],[67,65,65,63,64,63,61,59,57,55,53,51],[67,65,65,63,64,63,61,59,57,55,53,51],[67,65,65,63,63,63,61,59,57,55,53,51],[67,65,65,63,64,63,61,59,57,55,53,51]];
+const AT3_DIFFS=[110,100,90,80,70,60,50,40,30,20,10,0];
+const AT3_OATS2=[-40,-20,0,5,10,15,20,25,30,35,40,45,50,55];
+const AT3_TBL=[[14.7,null,null,null,null,null,null,null,null,null,null,null,null,null],[15.0,10.3,null,null,null,null,null,null,null,null,null,null,null,null],[14.0,11.5,null,null,null,null,null,null,null,null,null,null,null,null],[12.8,11.7,7.2,null,null,null,null,null,null,null,null,null,null,null],[10.7,10.7,8.3,7.2,5.6,null,null,null,null,null,null,null,null,null],[9.2,9.4,8.6,8.4,6.8,5.7,4.1,null,null,null,null,null,null,null],[7.8,7.5,7.5,7.2,7.0,6.9,5.3,4.2,2.7,null,null,null,null,null],[null,6.0,6.1,5.9,5.8,5.8,5.0,4.2,4.0,4.0,4.6,null,null,null],[null,4.6,4.4,4.5,4.6,4.5,4.4,4.3,4.3,4.2,4.1,4.0,4.0,null],[null,null,2.9,3.0,3.0,2.9,2.9,2.9,2.9,2.9,2.8,2.8,2.7,2.7],[null,null,1.5,1.5,1.5,1.4,1.4,1.5,1.5,1.5,1.4,1.4,1.4,1.4],[null,null,0,0,0,0,0,0,0,0,0,0,0,0]];
+function computeAssumedTemp(){
+  const oat=+document.getElementById('at_oat').value;
+  const alt=+document.getElementById('at_alt').value;
+  const assumed=+document.getElementById('at_assumed').value;
+  const warnEl=document.getElementById('at_warn');
+  const maxA=interp2D(AT1_OATS,AT1_ALTS,AT1_TBL,clamp(oat,10,55),clamp(alt,-1000,10000));
+  const effA=Math.min(assumed,maxA);
+  let warn='';
+  if(assumed>maxA)warn=`⚠ Assumed temp (${assumed}°C) > max autorisé (${Math.round(maxA)}°C)`;
+  if(assumed<=oat)warn='⚠ Assumed temp ≤ OAT réel — pas de réduction possible';
+  const n1Max=interp2D(N1_OATS,N1_ALTS,N1_TBL,effA,alt);
+  const diff=clamp(effA-oat,0,110);
+  const adj=interp2D(AT3_DIFFS,AT3_OATS2,AT3_TBL,diff,clamp(oat,-40,55));
+  const n1Final=n1Max-adj;
+  document.getElementById('at_max_assumed').textContent=Math.round(maxA);
+  document.getElementById('at_n1_max').textContent=n1Max.toFixed(1);
+  document.getElementById('at_adj').textContent=adj.toFixed(1);
+  document.getElementById('at_n1_final').textContent=n1Final.toFixed(1);
+  document.getElementById('at_result').style.display='grid';
+  if(warn){warnEl.textContent=warn;warnEl.classList.add('show');}else{warnEl.classList.remove('show');}
+}
+
+// ─── ANTI-SKID B737-800 ──────────────────────────────
+const AS_FL=[2000,2500,3000,3500,4000];
+const AS_ADJ=[-19,-16,-13,-11,-10];
+function computeAntiSkid(){
+  const field=+document.getElementById('as_field').value;
+  const wt=+document.getElementById('as_wt').value;
+  const v1=+document.getElementById('as_v1').value;
+  const wtR=wt-8100;
+  const v1Adj=interp1D(AS_FL,AS_ADJ,clamp(field,2000,4000));
+  const v1New=Math.round(v1+v1Adj);
+  document.getElementById('as_wt_result').textContent=wtR.toLocaleString('fr');
+  document.getElementById('as_v1_result').textContent=v1New;
+  document.getElementById('as_detail').innerHTML=`Piste ${field}m → ΔV1 = ${Math.round(v1Adj)} kts<br>V1 : ${v1} → ${v1New} KIAS<br>Si V1 < V1(MCG) → TO permis si acc-stop ≥ 1800m`;
+  document.getElementById('as_result').style.display='block';
+}
+
+// ─── VREF B737-800 ───────────────────────────────────
+const VR_W=[85,80,75,70,65,60,55,50,45,40];
+const VR_D={40:[159,154,148,143,139,133,127,121,114,107],30:[167,162,156,151,147,141,134,128,121,114],15:[174,169,163,157,153,147,140,133,126,119]};
+function computeVref(){
+  const wt=+document.getElementById('vref_wt').value;
+  const fl=+document.getElementById('vref_flaps').value;
+  const v40=Math.round(interp1D(VR_W,VR_D[40],wt));
+  const v30=Math.round(interp1D(VR_W,VR_D[30],wt));
+  const vref=fl==40?v40:fl==30?v30:Math.round(interp1D(VR_W,VR_D[15],wt));
+  document.getElementById('vref_val').textContent=vref;
+  document.getElementById('vapp_val').textContent=vref+5;
+  document.getElementById('vref_result').style.display='grid';
+  const grid=document.getElementById('flap_grid');grid.innerHTML='';
+  const colors=['rb-c7','rb-c2','rb-c1','rb-c3','rb-c5','rb-c4','rb-c8','rb-c10'];
+  [['UP',v40+70],[1,v40+50],[5,v40+30],[10,v40+30],[15,v40+20],[25,v40+10],[30,v30],[40,v40]].forEach(([fp,spd],i)=>{
+    const b=document.createElement('div');
+    b.className='result-box '+colors[i%colors.length];
+    b.innerHTML=`<span class="result-label">FLAP ${fp}</span><div class="result-value" style="font-size:18px;">${spd}</div><div class="result-unit">KIAS</div>`;
+    grid.appendChild(b);
+  });
+  document.getElementById('flap_speeds_result').style.display='block';
+}
+
+// ─── APU ─────────────────────────────────────────────
+const APU_FF_ALTS=[39,35,31,25,20,15,10,5];
+const APU_FF_VALS=[45,45,50,60,65,75,85,95];
+function computeAPU(){
+  const alt=+document.getElementById('apu_alt').value;
+  const use=document.getElementById('apu_use').value;
+  const dur=+document.getElementById('apu_dur').value;
+  const maxAlt=use==='elec'?41000:use==='bleed'?17000:10000;
+  const ok=alt*1000<=maxAlt;
+  const ff=Math.round(interp1D(APU_FF_ALTS,APU_FF_VALS,clamp(alt,5,39)));
+  const total=Math.round(ff*dur/60);
+  const box=document.getElementById('apu_status_box');
+  const warnEl=document.getElementById('apu_warn');
+  document.getElementById('apu_ff').textContent=ff;
+  document.getElementById('apu_total').textContent=total;
+  document.getElementById('apu_result').style.display='block';
+  if(ok){box.className='result-box rb-c2';document.getElementById('apu_status').textContent='OK';warnEl.classList.remove('show');}
+  else{box.className='result-box rb-c6';document.getElementById('apu_status').textContent='NON';warnEl.textContent=`⚠ Alt ${(alt*1000).toLocaleString()} ft > limite ${maxAlt.toLocaleString()} ft`;warnEl.classList.add('show');}
+}
+
+// ─── ENGINE INOP GO-AROUND B737-800 ──────────────────
+const EI_OATS=[54,50,46,42,38,34,30,26,22,18,14,10,6,2];
+const EI_ALTS=[0,2000,4000,6000,8000,10000];
+const EI_REF=[[3.09,null,null,null,null,null],[3.77,2.70,null,null,null,null],[4.27,3.35,2.30,null,null,null],[4.78,3.82,2.90,1.84,null,null],[5.30,4.30,3.34,2.37,1.27,null],[5.83,4.80,3.81,2.80,1.65,0.73],[6.38,5.27,4.20,3.17,2.07,1.15],[6.41,5.63,4.49,3.45,2.42,1.48],[6.44,5.65,4.71,3.64,2.66,1.71],[6.46,5.67,4.72,3.82,2.82,1.87],[6.49,5.68,4.74,3.83,2.96,2.01],[6.51,5.70,4.75,3.84,2.97,2.15],[6.53,5.71,4.76,3.85,2.98,2.16],[6.55,5.73,4.78,3.86,2.99,2.17]];
+const EI_WT_ROWS=[80,75,70,65,60,55,50];
+const EI_GRAD_COLS=[0,1,2,3,4,5,6,7,8];
+const EI_WT_ADJ=[[-2.31,-2.61,-2.91,-3.19,-3.47,-3.73,-3.99,-4.25,-4.49],[-1.89,-2.12,-2.36,-2.58,-2.81,-3.03,-3.24,-3.44,-3.65],[-1.36,-1.53,-1.69,-1.85,-2.01,-2.17,-2.32,-2.47,-2.62],[-0.73,-0.82,-0.91,-0.99,-1.08,-1.16,-1.24,-1.32,-1.40],[0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00],[0.83,0.94,1.04,1.15,1.25,1.36,1.46,1.56,1.66],[1.78,2.02,2.27,2.51,2.75,2.98,3.21,3.44,3.66]];
+const EI_WADJ_COLS=[0,1,2,3,4,5,6,7,8];
+const EI_SPD_ADJ=[[-0.24,-0.25,-0.26,-0.27,-0.27,-0.28,-0.28,-0.27,-0.27],[0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00],[0.13,0.12,0.12,0.13,0.14,0.15,0.17,0.20,0.23],[0.27,0.25,0.25,0.25,0.26,0.28,0.31,0.34,0.38],[0.40,0.38,0.37,0.37,0.37,0.38,0.40,0.42,0.46],[0.54,0.51,0.49,0.47,0.46,0.45,0.45,0.45,0.46],[0.68,0.64,0.61,0.57,0.53,0.49,0.46,0.42,0.39]];
+function computeEngineInop(){
+  const oat=+document.getElementById('ei_oat').value;
+  const alt=+document.getElementById('ei_alt').value;
+  const wt=+document.getElementById('ei_wt').value;
+  const spdIdx=+document.getElementById('ei_spd').value;
+  const packs=document.getElementById('ei_packs').value;
+  const eai=document.getElementById('ei_eai').value;
+  const wai=document.getElementById('ei_wai').value;
+  const ice=document.getElementById('ei_ice').value;
+  const refGrad=interp2D(EI_OATS,EI_ALTS,EI_REF,clamp(oat,2,54),clamp(alt,0,10000));
+  const wAdj=interp2D(EI_WT_ROWS,EI_GRAD_COLS,EI_WT_ADJ,clamp(wt,50,80),clamp(refGrad,0,8));
+  const wtAdjGrad=refGrad+wAdj;
+  const sAdj=interp1D(EI_WADJ_COLS,EI_SPD_ADJ[spdIdx],clamp(wtAdjGrad,0,8));
+  let finalGrad=wtAdjGrad+sAdj;
+  let corrections=[];
+  if(packs==='off'){finalGrad+=0.4;corrections.push('+0.4% (packs off)');}
+  if(eai==='on'){finalGrad-=0.1;corrections.push('-0.1% (engine A/I on)');}
+  if(wai==='on'){finalGrad-=0.3;corrections.push('-0.3% (eng+wing A/I on)');}
+  if(ice==='yes'){finalGrad-=1.0;corrections.push('-1.0% (icing <10°C)');}
+  document.getElementById('ei_ref').textContent=refGrad.toFixed(2);
+  document.getElementById('ei_wadj').textContent=(wAdj>=0?'+':'')+wAdj.toFixed(2);
+  document.getElementById('ei_sadj').textContent=(sAdj>=0?'+':'')+sAdj.toFixed(2);
+  document.getElementById('ei_final').textContent=finalGrad.toFixed(2);
+  document.getElementById('ei_result').style.display='grid';
+  const warnEl=document.getElementById('ei_warn');
+  if(finalGrad<2.1){warnEl.textContent=`⚠ Gradient ${finalGrad.toFixed(2)}% < 2.1% minimum requis !`;warnEl.classList.add('show');}else{warnEl.classList.remove('show');}
+  const detEl=document.getElementById('ei_detail');
+  detEl.innerHTML=`Grad ref: ${refGrad.toFixed(2)}% | Adj poids: ${(wAdj>=0?'+':'')}${wAdj.toFixed(2)}% | Adj vitesse: ${(sAdj>=0?'+':'')}${sAdj.toFixed(2)}%${corrections.length?'<br>'+corrections.join(', '):''}`;
+  detEl.style.display='block';
+}
+
+// ─── VMBE ────────────────────────────────────────────
+const VMBE_OATS=[54,50,46,42,38,34,30,26,22,18,14,10,6,2,-2,-6,-10];
+const VMBE_ALTS=[-2000,0,2000,4000,6000,8000,10000];
+const VMBE_REF=[[197,189,null,null,null,null,null],[197,190,183,null,null,null,null],[198,191,184,177,null,null,null],[199,191,185,178,172,null,null],[200,192,186,179,173,167,null],[201,193,186,180,174,168,161],[202,194,187,181,174,168,162],[203,195,189,182,176,169,163],[205,197,190,183,177,170,164],[206,198,191,184,178,172,166],[208,199,193,186,179,173,167],[210,201,194,187,180,174,168],[210,203,196,189,182,175,169],[210,205,197,190,183,177,170],[210,206,199,192,185,178,172],[210,208,201,194,186,179,173],[210,210,203,195,188,181,174]];
+const VMBE_WT_ROWS=[42,46,50,54,58,62,66,70,74,78,82,86];
+const VMBE_VMBE_COLS=[140,145,150,155,160,165,170,175,180,185,190,195,200,205,210];
+const VMBE_WT_ADJ=[[168,174,180,186,192,198,205,210,210,210,210,210,210,210,210],[159,165,171,176,182,188,194,200,205,210,210,210,210,210,210],[152,158,163,168,174,179,185,190,196,201,207,210,210,210,210],[146,151,156,161,166,172,177,182,187,192,198,203,208,210,210],[140,145,150,155,160,165,170,175,180,185,190,195,200,205,210],[135,140,145,149,154,159,164,169,173,178,183,188,193,197,202],[131,135,140,144,149,154,158,163,167,172,177,181,186,190,195],[127,131,136,140,145,149,153,158,162,167,171,175,180,184,189],[124,128,132,136,141,145,149,153,158,162,166,170,174,179,183],[120,125,129,133,137,141,145,149,153,157,161,166,170,174,178],[118,122,126,130,134,137,141,145,149,153,157,161,165,169,173],[117,120,124,128,132,135,139,143,146,150,154,157,161,165,169]];
+function computeVMBE(){
+  const oat=+document.getElementById('vmbe_oat').value;
+  const alt=+document.getElementById('vmbe_alt').value;
+  const wt=+document.getElementById('vmbe_wt').value;
+  const slope=+document.getElementById('vmbe_slope').value;
+  const wind=+document.getElementById('vmbe_wind').value;
+  let vmbeRef=Math.round(interp2D(VMBE_OATS,VMBE_ALTS,VMBE_REF,clamp(oat,-10,54),clamp(alt,-2000,10000)));
+  // Weight adjusted VMBE
+  const vmbeWtAdj=Math.round(interp2D(VMBE_WT_ROWS,VMBE_VMBE_COLS,VMBE_WT_ADJ,clamp(wt,42,86),clamp(vmbeRef,140,210)));
+  // Adjustments
+  let vmbeAdj=vmbeWtAdj;
+  vmbeAdj+=slope*1; // +1 kt per 1% uphill
+  if(slope<0)vmbeAdj+=slope*3; // actually -4 per 1% downhill → total -4 (already +1 above so -3 more)
+  vmbeAdj+=wind>0?wind/10*(-19):wind/10*3; // headwind +3/10kts, tailwind -19/10kts
+  vmbeAdj=Math.round(vmbeAdj);
+  document.getElementById('vmbe_ref').textContent=vmbeRef;
+  document.getElementById('vmbe_adj').textContent=vmbeAdj;
+  document.getElementById('vmbe_result').style.display='grid';
+  const warnEl=document.getElementById('vmbe_warn');
+  warnEl.classList.remove('show');
+}
+
+// ─── QUICK TURNAROUND ────────────────────────────────
+const QT_OATS=[54,50,45,40,35,30,25,20,15,10,5,0,-5,-10,-15,-20,-30,-40,-50,-54];
+const QT_ALTS=[0,2000,4000,6000,8000,10000];
+const QT_TBL=[[74.9,null,null,null,null,null],[75.3,72.6,null,null,null,null],[76.0,73.2,70.4,null,null,null],[76.6,73.8,71.0,68.3,null,null],[77.3,74.4,71.6,68.9,66.1,null],[77.9,75.1,72.2,69.5,66.8,63.7],[78.6,75.7,72.8,70.1,67.4,64.2],[79.3,76.4,73.5,70.7,68.0,64.8],[80.0,77.1,74.1,71.3,68.6,65.4],[80.7,77.8,74.8,72.0,69.2,66.5],[81.5,78.5,75.5,72.6,69.8,67.1],[82.2,79.2,76.2,73.3,70.5,67.7],[83.0,79.9,76.9,74.0,71.2,68.4],[83.9,80.7,77.7,74.7,71.8,69.0],[84.7,81.5,78.5,75.5,72.6,69.7],[85.6,82.3,79.2,76.2,73.3,70.4],[86.1,84.1,80.9,77.9,74.8,71.8],[86.1,86.0,82.7,79.5,76.5,73.4],[86.1,86.1,84.6,81.3,78.2,75.1],[86.1,86.1,85.4,82.0,78.9,75.8]];
+function computeQTurn(){
+  const oat=+document.getElementById('qt_oat').value;
+  const alt=+document.getElementById('qt_alt').value;
+  const slope=+document.getElementById('qt_slope').value;
+  const wind=+document.getElementById('qt_wind').value;
+  let wt=interp2D(QT_OATS,QT_ALTS,QT_TBL,clamp(oat,-54,54),clamp(alt,0,10000));
+  // Slope adjustment
+  wt += slope > 0 ? slope*0.6 : slope*(-1.15); // +600 kg/1% up, -1150 kg/1% down
+  // Wind adjustment (headwind neg, tailwind pos in our convention)
+  wt += wind < 0 ? (-wind/10)*1.55 : -(wind/10)*8.15; // headwind +1550/10kts, tailwind -8150/10kts
+  const warnEl=document.getElementById('qt_warn');
+  document.getElementById('qt_wt').textContent=wt.toFixed(1);
+  document.getElementById('qt_result').style.display='grid';
+  warnEl.classList.remove('show');
+}
+
+// ─── ALTERNATE MODE EEC ──────────────────────────────
+const EEC_WT_COLS=[46,50,54,58,62,66,70,74,78,82,86];
+const EEC_DATA={
+  field:[43.6,47.4,51.1,54.9,58.7,62.4,66.2,70.0,73.8,77.5,81.3],
+  climb:[42.6,46.4,50.2,53.9,57.7,61.5,65.2,69.0,72.8,76.6,80.3],
+  obstacle:[42.5,46.2,50.0,53.7,57.4,61.2,64.9,68.7,72.4,76.1,79.9],
+  brake:[45.2,49.2,53.2,57.2,61.2,65.1,69.1,73.1,77.1,81.1,85.1]
+};
+function computeAltEEC(){
+  const normalWt=+document.getElementById('eec_wt').value;
+  const type=document.getElementById('eec_type').value;
+  const altWt=interp1D(EEC_WT_COLS,EEC_DATA[type],clamp(normalWt,46,86));
+  const delta=altWt-normalWt;
+  document.getElementById('eec_wt_result').textContent=altWt.toFixed(1);
+  document.getElementById('eec_delta').textContent=(delta>=0?'+':'')+delta.toFixed(1);
+  document.getElementById('eec_result').style.display='grid';
+}
+</script>
+</body>
+</html>
